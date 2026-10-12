@@ -1,0 +1,53 @@
+Title: Die Chance für deine Ideen!
+
+----
+
+Project-start-date: 2026-11-06
+
+----
+
+Project-start-time: 08:00:00
+
+----
+
+Project-status-from: aktiv
+
+----
+
+Project-status-to: 
+
+----
+
+Image: 
+
+----
+
+Headline: 
+
+----
+
+Description: <p>Am 6. und 7. November laden wir bis zu 50 interessierte Bürgerinnen und Bürger ins MachMit!Haus ein. Es geht um nichts weniger als die Zukunft Goslar... denn deine Idee zählen!</p><p>Jetzt anmelden!</p>
+
+----
+
+Tags: 
+
+----
+
+Seo-title: 
+
+----
+
+Seo-description: 
+
+----
+
+Social-image: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: pwnnwhyseapm0iwv
