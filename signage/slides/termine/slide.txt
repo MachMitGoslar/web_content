@@ -1,0 +1,169 @@
+Title: Termine
+
+----
+
+Slide-type: calendar
+
+----
+
+Content-layout: 
+
+----
+
+Canva-embed-url: 
+
+----
+
+Template-preset: 
+
+----
+
+Template-theme: 
+
+----
+
+Template-title: 
+
+----
+
+Template-subtitle: 
+
+----
+
+Template-date: 
+
+----
+
+Template-time: 
+
+----
+
+Template-end-time: 
+
+----
+
+Template-location: 
+
+----
+
+Template-label: 
+
+----
+
+Template-message: 
+
+----
+
+Template-highlight: 
+
+----
+
+Template-footer: 
+
+----
+
+Template-image: 
+
+----
+
+Video-source: upload
+
+----
+
+Video-file: 
+
+----
+
+Video-embed: 
+
+----
+
+Video-autoplay: true
+
+----
+
+Video-muted: true
+
+----
+
+Video-loop: false
+
+----
+
+Calendar-source-type: external
+
+----
+
+Calendar-source: https://oveda.de/organizers/539/ical
+
+----
+
+Calendar-pages: - page://v21wdmfeltonozez
+
+----
+
+Calendar-layout: grid
+
+----
+
+Calendar-range: month
+
+----
+
+Calendar-max-events: 6
+
+----
+
+Duration-mode: auto
+
+----
+
+Duration-override: 60
+
+----
+
+Transition: fade
+
+----
+
+Transition-duration: 1
+
+----
+
+Bg-type: none
+
+----
+
+Bg-image: 
+
+----
+
+Bg-video: 
+
+----
+
+Bg-position: center
+
+----
+
+Bg-size: cover
+
+----
+
+Overlay-enabled: true
+
+----
+
+Overlay-color: #000000
+
+----
+
+Overlay-opacity: 40
+
+----
+
+Overlay-gradient: none
+
+----
+
+Uuid: y04heg18jsf1igut
