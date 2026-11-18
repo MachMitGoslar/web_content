@@ -1,0 +1,29 @@
+Title: Weihnachtsgrüße
+
+----
+
+Fields: [{"attrs":[],"columns":[{"blocks":[{"content":{"key":"absender","label":"Absender","placeholder":"","required":"false","errormessage":"","maxlength":"","allowedcharacters":"all","maxlengtherrormessage":"","characterserrormessage":""},"id":"4b49aa92-e931-44bf-af05-096528223cfa","isHidden":false,"type":"text-field"}],"id":"e3befbcb-b9ba-4409-a3ff-c3a34f837948","width":"1/1"}],"id":"79412376-c3ab-4967-8428-b0bdf4d0d581"},{"attrs":[],"columns":[{"blocks":[{"content":{"key":"dein-weihnachtsgrupp","label":"Dein Weihnachtsgrupp","placeholder":"","required":"true","errormessage":"","maxlength":140,"maxlengtherrormessage":""},"id":"e49b6b84-9e5d-4297-8005-89fa60d088db","isHidden":false,"type":"textarea-field"}],"id":"896b921c-f328-41e5-82cb-6ce90c662139","width":"1/1"}],"id":"165e387f-e80a-4de7-9e90-68b43c936103"}]
+
+----
+
+Actions: [{"content":{"treeslide":["page://p1mq5xgkubyiop96"],"namefield":"4b49aa92-e931-44bf-af05-096528223cfa","textfield":"e49b6b84-9e5d-4297-8005-89fa60d088db"},"id":"8baab317-b321-4169-a79d-276efb86eb90","isHidden":false,"type":"christmas-tree-action"}]
+
+----
+
+Successmessage: 
+
+----
+
+Continueonerror: false
+
+----
+
+Runworkflowinqueue: true
+
+----
+
+Storesubmissions: true
+
+----
+
+Uuid: y8tmb7txzk2luuy8
