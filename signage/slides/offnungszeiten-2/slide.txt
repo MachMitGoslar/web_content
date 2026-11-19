@@ -194,7 +194,7 @@ Overlay-gradient: to-top
 
 ----
 
-Overlay-strength: 
+Overlay-strength: 85
 
 ----
 
