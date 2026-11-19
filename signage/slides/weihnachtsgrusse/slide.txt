@@ -186,7 +186,7 @@ Overlay-color: #005e1a
 
 ----
 
-Overlay-opacity: 40
+Overlay-opacity: 100
 
 ----
 
@@ -194,7 +194,7 @@ Overlay-gradient: to-top
 
 ----
 
-Overlay-strength: 
+Overlay-strength: 75
 
 ----
 
