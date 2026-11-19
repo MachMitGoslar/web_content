@@ -2,7 +2,7 @@ Title: Allgemein
 
 ----
 
-Channel-id: 
+Channel-id: allgemein
 
 ----
 
