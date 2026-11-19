@@ -14,11 +14,20 @@ Status: true
 
 ----
 
-Assigned-channel: signage/channels/aktuelle-veranstaltungen-und-projekte
+Assigned-channel: signage/channels/allgemein
 
 ----
 
-Channel-schedule: 
+Channel-schedule:
+
+- 
+  channel: signage/channels/machmit-geburtstag
+  mode: add
+  days: thu
+  date_start: 2026-11-19
+  date_end: ""
+  time_start: ""
+  time_end: ""
 
 ----
 
