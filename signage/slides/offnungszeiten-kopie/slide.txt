@@ -30,6 +30,10 @@ Template-subtitle: offenes Sprachcafé für Frauen zum gemeinsamen Deutsch üben
 
 ----
 
+Template-recurrence: jeden Donnerstag
+
+----
+
 Template-date: 2026-11-12
 
 ----
@@ -114,6 +118,30 @@ Calendar-max-events: 5
 
 ----
 
+Tree-title: 
+
+----
+
+Tree-subtitle: 
+
+----
+
+Tree-form-link: 
+
+----
+
+Tree-qr-label: 
+
+----
+
+Tree-visible-balls: 
+
+----
+
+Tree-seconds-per-greeting: 
+
+----
+
 Duration-mode: manual
 
 ----
@@ -163,6 +191,10 @@ Overlay-opacity: 90
 ----
 
 Overlay-gradient: none
+
+----
+
+Overlay-strength: 
 
 ----
 
