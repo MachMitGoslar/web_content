@@ -2,7 +2,7 @@ Title: donnerstag
 
 ----
 
-Channel-id: 
+Channel-id: thursday
 
 ----
 
@@ -34,7 +34,11 @@ Default-overlay-strength: 60
 
 ----
 
-Slides: 
+Slides:
+
+- page://a1bupdqunmxepyil
+- page://3d9soee4srwddybv
+- page://5onsyyrrqmn7yuoh
 
 ----
 
