@@ -30,6 +30,10 @@ Template-subtitle:
 
 ----
 
+Template-recurrence: 
+
+----
+
 Template-date: 
 
 ----
@@ -178,7 +182,7 @@ Overlay-enabled: true
 
 ----
 
-Overlay-color: #000000
+Overlay-color: #005e1a
 
 ----
 
@@ -186,7 +190,11 @@ Overlay-opacity: 40
 
 ----
 
-Overlay-gradient: none
+Overlay-gradient: to-top
+
+----
+
+Overlay-strength: 
 
 ----
 
