@@ -186,7 +186,7 @@ Overlay-color: #e00808
 
 ----
 
-Overlay-opacity: 75
+Overlay-opacity: 85
 
 ----
 
@@ -194,7 +194,7 @@ Overlay-gradient: to-top
 
 ----
 
-Overlay-strength: 10
+Overlay-strength: 100
 
 ----
 
