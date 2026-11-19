@@ -194,7 +194,7 @@ Overlay-gradient: radial
 
 ----
 
-Overlay-strength: 10
+Overlay-strength: 100
 
 ----
 
