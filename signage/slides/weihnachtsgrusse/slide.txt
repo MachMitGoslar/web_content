@@ -190,7 +190,7 @@ Overlay-opacity: 100
 
 ----
 
-Overlay-gradient: to-bottom
+Overlay-gradient: radial
 
 ----
 
