@@ -1,0 +1,53 @@
+Title: In den letzten Abstimmungen
+
+----
+
+Project-start-date: 2026-11-16
+
+----
+
+Project-start-time: 10:00:00
+
+----
+
+Project-status-from: abgeschlossen
+
+----
+
+Project-status-to: in Planung
+
+----
+
+Image: 
+
+----
+
+Headline: 
+
+----
+
+Description: <p>Das Wetter wird kühler und der Baum auf dem Marktplatz wird geschmückt... höchste Zeit an Weihnachten zu denken! Wir gehen wieder in die Planung</p>
+
+----
+
+Tags: 
+
+----
+
+Seo-title: 
+
+----
+
+Seo-description: 
+
+----
+
+Social-image: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: 7y1y6vtnnffmfagp

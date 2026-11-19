@@ -1,4 +1,4 @@
-Title: Kreativcafé
+Title: Sprachcafé
 
 ----
 
@@ -22,15 +22,15 @@ Template-theme: light
 
 ----
 
-Template-title: Kreativcafé
+Template-title: Internationales Sprachcafé
 
 ----
 
-Template-subtitle: Offenes Kreativcafé im MachMit!Haus
+Template-subtitle: offenes Sprachcafé für Frauen zum gemeinsamen Deutsch üben
 
 ----
 
-Template-date: 2026-10-12
+Template-date: 2026-11-12
 
 ----
 
@@ -38,11 +38,11 @@ Template-time: 15:00:00
 
 ----
 
-Template-end-time: 16:30:00
+Template-end-time: 17:00:00
 
 ----
 
-Template-location: Projektraum
+Template-location: Foyer
 
 ----
 
@@ -130,7 +130,7 @@ Transition-duration: 1
 
 ----
 
-Bg-type: none
+Bg-type: color
 
 ----
 
@@ -150,15 +150,15 @@ Bg-size: cover
 
 ----
 
-Overlay-enabled: false
+Overlay-enabled: true
 
 ----
 
-Overlay-color: #000000
+Overlay-color: #fff
 
 ----
 
-Overlay-opacity: 40
+Overlay-opacity: 90
 
 ----
 

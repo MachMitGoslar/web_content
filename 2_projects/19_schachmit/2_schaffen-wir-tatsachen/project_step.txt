@@ -1,0 +1,53 @@
+Title: Schaffen wir Tatsachen
+
+----
+
+Project-start-date: 2026-11-03
+
+----
+
+Project-start-time: 12:00:00
+
+----
+
+Project-status-from: in Planung
+
+----
+
+Project-status-to: in Vorbereitung
+
+----
+
+Image: 
+
+----
+
+Headline: <p>Schaffen wir Tatsachen!</p>
+
+----
+
+Description: <p>Ab heute ist klar, das Projekt geht an den Start. Das Werbematerial wird erstellt, die Termine sind blockiert. Nun fehlen nur noch Interessenten</p>
+
+----
+
+Tags: 
+
+----
+
+Seo-title: 
+
+----
+
+Seo-description: 
+
+----
+
+Social-image: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: 5efkkgvcw49knk2f

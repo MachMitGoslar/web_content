@@ -18,8 +18,8 @@ Link:
 
 ----
 
-Uuid: yphmoa1xbuvmdp6d
+Uuid: a1bupdqunmxepyil
 
 ----
 
-Template: blocks/image
+Template: image

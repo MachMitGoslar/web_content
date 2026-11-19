@@ -1,0 +1,53 @@
+Title: Der erste Termin
+
+----
+
+Project-start-date: 2026-11-09
+
+----
+
+Project-start-time: 18:00:00
+
+----
+
+Project-status-from: in Vorbereitung
+
+----
+
+Project-status-to: aktiv
+
+----
+
+Image: 
+
+----
+
+Headline: 
+
+----
+
+Description: <p>Am 9. November ist es endlich soweit, der erste Schach!Mit Termin ist da. Auf gute Spiele bei uns im Haus</p>
+
+----
+
+Tags: 
+
+----
+
+Seo-title: 
+
+----
+
+Seo-description: 
+
+----
+
+Social-image: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: uyrfmd71xrb9azjj

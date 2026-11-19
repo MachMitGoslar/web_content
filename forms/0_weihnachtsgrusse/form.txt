@@ -2,11 +2,11 @@ Title: Weihnachtsgrüße
 
 ----
 
-Fields: [{"attrs":[],"columns":[{"blocks":[{"content":{"key":"absender","label":"Absender","placeholder":"","required":"false","errormessage":"","maxlength":"","allowedcharacters":"all","maxlengtherrormessage":"","characterserrormessage":""},"id":"4b49aa92-e931-44bf-af05-096528223cfa","isHidden":false,"type":"text-field"}],"id":"e3befbcb-b9ba-4409-a3ff-c3a34f837948","width":"1/1"}],"id":"79412376-c3ab-4967-8428-b0bdf4d0d581"},{"attrs":[],"columns":[{"blocks":[{"content":{"key":"dein-weihnachtsgrupp","label":"Dein Weihnachtsgrupp","placeholder":"","required":"true","errormessage":"","maxlength":140,"maxlengtherrormessage":""},"id":"e49b6b84-9e5d-4297-8005-89fa60d088db","isHidden":false,"type":"textarea-field"}],"id":"896b921c-f328-41e5-82cb-6ce90c662139","width":"1/1"}],"id":"165e387f-e80a-4de7-9e90-68b43c936103"},{"attrs":[],"columns":[{"blocks":[{"content":{"label":""},"id":"00b28faf-6333-4db0-90c4-16cedf12b388","isHidden":false,"type":"button-field"}],"id":"db420d1d-8050-44bb-8059-2dfda8aeb57d","width":"1/1"}],"id":"e577e3a4-625d-43e7-92b7-385d62c590bd"}]
+Fields: [{"attrs":[],"columns":[{"blocks":[{"content":{"key":"absender","label":"Absender","placeholder":"","required":"true","errormessage":"","maxlength":"","allowedcharacters":"all","maxlengtherrormessage":"","characterserrormessage":""},"id":"7c61d157-6717-4634-9128-017c6fbce03f","isHidden":false,"type":"text-field"}],"id":"66e91312-7711-4c2e-88b7-8006a43ffeea","width":"1/1"}],"id":"312ece69-c836-43cc-82e0-73ae2b96f62e"},{"attrs":[],"columns":[{"blocks":[{"content":{"key":"gru-botschaft","label":"Grußbotschaft","placeholder":"","required":"true","errormessage":"","maxlength":140,"maxlengtherrormessage":""},"id":"3a1a9561-4c5e-46c4-9095-e717d7d4bc51","isHidden":false,"type":"textarea-field"}],"id":"bfedd5ab-5f65-46b6-86a9-cfeb6c864b67","width":"1/1"}],"id":"d88f9358-6c86-4fa9-9728-e243bbdd5240"},{"attrs":[],"columns":[{"blocks":[{"content":{"key":"accnoledge","label":"","options":[{"value":"dsgvo","label":"Ich stimme der Speicherung, Übertragung und Verwendung meiner Daten für die Funktion \"Weihnachtsgrüße\" auf dem Infosystem von machmit.goslar.de zu. Die Datenschutzrichtlinien der Stadt Goslar finden Anwendung."},{"value":"moderation","label":"Ich verstehe dass meine Einsendung im Vorfeld freigegeben wird"}],"min":2,"max":2,"errormessage":""},"id":"544e668a-a76d-4aff-abc6-70a8c27c4436","isHidden":false,"type":"checkbox-field"}],"id":"2c992436-5d8a-41f6-b1b7-277110a7b7be","width":"1/1"}],"id":"da661f34-432a-468f-a459-074a03c01729"},{"attrs":[],"columns":[{"blocks":[{"content":{"label":""},"id":"43a24314-e092-4210-9294-13fc972e1871","isHidden":false,"type":"button-field"}],"id":"5fc32a3b-c8ff-4494-a054-2d63407074f2","width":"1/1"}],"id":"9426e919-7620-42b7-8689-6b315265843b"}]
 
 ----
 
-Actions: [{"content":{"treeslide":["page://p1mq5xgkubyiop96"],"namefield":"4b49aa92-e931-44bf-af05-096528223cfa","textfield":"e49b6b84-9e5d-4297-8005-89fa60d088db"},"id":"8baab317-b321-4169-a79d-276efb86eb90","isHidden":false,"type":"christmas-tree-action"}]
+Actions: [{"content":{"treeslide":["page://pnkgij60l8c26qjg"],"namefield":"7c61d157-6717-4634-9128-017c6fbce03f","textfield":"3a1a9561-4c5e-46c4-9095-e717d7d4bc51"},"id":"adce97cc-4a00-4725-88d4-435319eb9efd","isHidden":false,"type":"christmas-tree-action"}]
 
 ----
 
@@ -26,4 +26,4 @@ Storesubmissions: true
 
 ----
 
-Uuid: y8tmb7txzk2luuy8
+Uuid: csed4dskj62pvqve

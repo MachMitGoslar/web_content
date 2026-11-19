@@ -1,0 +1,53 @@
+Title: Annahmestelle: Weihnachtspäckchen für die Ukraine
+
+----
+
+Project-start-date: 2026-11-11
+
+----
+
+Project-start-time: 18:00:00
+
+----
+
+Project-status-from: aktiv
+
+----
+
+Project-status-to: 
+
+----
+
+Image: - file://4k84lwozvntcemh0
+
+----
+
+Headline: 
+
+----
+
+Description: <p>Auch in diesem Jahr sind wir wieder Annahmestelle für das Projekt "Weihnachtspäckchen" für die Ukraine. Mehr Infos gibt es hier!</p>
+
+----
+
+Tags: 
+
+----
+
+Seo-title: 
+
+----
+
+Seo-description: 
+
+----
+
+Social-image: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: iyhfzvnfnq7etimh

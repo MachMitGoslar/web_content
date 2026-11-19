@@ -1,0 +1,53 @@
+Title: Alte/Neue Kacheln
+
+----
+
+Project-start-date: 2026-10-30
+
+----
+
+Project-start-time: 10:00:00
+
+----
+
+Project-status-from: aktiv
+
+----
+
+Project-status-to: aktiv
+
+----
+
+Image: 
+
+----
+
+Headline: <p>Alte/Neue Kacheln - Herbstputz</p>
+
+----
+
+Description: <p>Wir haben Herbstputz gemacht und ein paar unserer beliebten Dashboard-Kacheln abgestaubt. Freut euch nun wieder auf aktuelle Informationen aus den Städten und Ortschaften rund um Goslar, sowie aus dem Christian-von-Dohm- und dem Ratsgymnasium. Auch die Leser Däle und die Fahrzeuge unsere Stadtbuslinien sind nun als Kacheln ganz frisch und einsatzfähig</p>
+
+----
+
+Tags: goslar app, dashboard, digitalisierung
+
+----
+
+Seo-title: 
+
+----
+
+Seo-description: Neuigkeiten aus der Goslar APP
+
+----
+
+Social-image: - file://lqb3jwwdbdhqd0xp
+
+----
+
+Robots: index
+
+----
+
+Uuid: nthdcfahudllwzcp

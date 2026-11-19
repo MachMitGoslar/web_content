@@ -1,0 +1,41 @@
+Title: Aktuelle Veranstaltungen und Projekte
+
+----
+
+Channel-id: 5
+
+----
+
+Description: Informieren über die aktuellen Veranstaltungen und Projekte.
+
+----
+
+Default-bg-image: 
+
+----
+
+Default-bg-video: 
+
+----
+
+Default-overlay-color: 
+
+----
+
+Default-overlay-opacity: 20
+
+----
+
+Slides:
+
+- page://pnkgij60l8c26qjg
+- page://vpgft1ee8dyrhpwb
+- page://ngmu7ukc1r206ayw
+- page://ensmeuu8k8op6lbz
+- page://3d9soee4srwddybv
+- page://rhn0kntriqnaxz1a
+- page://5onsyyrrqmn7yuoh
+
+----
+
+Uuid: wr5j5s7zjy1zwz51

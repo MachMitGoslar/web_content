@@ -1,0 +1,53 @@
+Title: Die Idee reift bei den Black Kaffees
+
+----
+
+Project-start-date: 2026-10-09
+
+----
+
+Project-start-time: 18:00:00
+
+----
+
+Project-status-from: 
+
+----
+
+Project-status-to: in Planung
+
+----
+
+Image: 
+
+----
+
+Headline: <p>Die Idee reift im Rahmen der Black Kaffees</p>
+
+----
+
+Description: <p>Bisher ist Schach ein fester Teil des Black Kaffee Formates im MachMit!Haus gewesen. Nun bekommt es seinen eigenen Platz. Organisiert, geplant und durchgeführt von Ole</p>
+
+----
+
+Tags: anfang, idee, losGehts
+
+----
+
+Seo-title: 
+
+----
+
+Seo-description: 
+
+----
+
+Social-image: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: mrsmt2vncytaipaw

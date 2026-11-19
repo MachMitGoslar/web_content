@@ -1,0 +1,193 @@
+Title: Weihnachtsgrüße
+
+----
+
+Slide-type: christmas_tree
+
+----
+
+Content-layout: 
+
+----
+
+Canva-embed-url: 
+
+----
+
+Template-preset: event_focus
+
+----
+
+Template-theme: light
+
+----
+
+Template-title: 
+
+----
+
+Template-subtitle: 
+
+----
+
+Template-date: 
+
+----
+
+Template-time: 
+
+----
+
+Template-end-time: 
+
+----
+
+Template-location: 
+
+----
+
+Template-label: 
+
+----
+
+Template-message: 
+
+----
+
+Template-highlight: 
+
+----
+
+Template-footer: 
+
+----
+
+Template-image: 
+
+----
+
+Video-source: upload
+
+----
+
+Video-file: 
+
+----
+
+Video-embed: 
+
+----
+
+Video-autoplay: true
+
+----
+
+Video-muted: true
+
+----
+
+Video-loop: false
+
+----
+
+Calendar-source-type: external
+
+----
+
+Calendar-source: 
+
+----
+
+Calendar-pages: 
+
+----
+
+Calendar-layout: list
+
+----
+
+Calendar-range: week
+
+----
+
+Calendar-max-events: 5
+
+----
+
+Tree-title: Happy Murmeltiertag!
+
+----
+
+Tree-subtitle: Ja, du brauchst eine Freigabe
+
+----
+
+Tree-form-link: page://ohdtxebhuyacicth
+
+----
+
+Tree-qr-label: 
+
+----
+
+Tree-visible-balls: 6
+
+----
+
+Tree-seconds-per-greeting: 6
+
+----
+
+Duration-mode: manual
+
+----
+
+Duration-override: 300
+
+----
+
+Transition: fade
+
+----
+
+Transition-duration: 1
+
+----
+
+Bg-type: image
+
+----
+
+Bg-image: - file://ybgpao2qzp8cbrti
+
+----
+
+Bg-video: 
+
+----
+
+Bg-position: focus
+
+----
+
+Bg-size: cover
+
+----
+
+Overlay-enabled: true
+
+----
+
+Overlay-color: #000000
+
+----
+
+Overlay-opacity: 40
+
+----
+
+Overlay-gradient: none
+
+----
+
+Uuid: pnkgij60l8c26qjg
