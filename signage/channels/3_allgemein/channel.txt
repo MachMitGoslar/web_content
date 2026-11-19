@@ -26,7 +26,7 @@ Default-overlay-opacity: 80
 
 ----
 
-Default-overlay-gradient: none
+Default-overlay-gradient: to-bottom
 
 ----
 
