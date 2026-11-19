@@ -36,7 +36,6 @@ Default-overlay-strength: 60
 
 Slides:
 
-- page://pnkgij60l8c26qjg
 - page://latrjoqrp6qkk3ly
 - page://3d9soee4srwddybv
 
