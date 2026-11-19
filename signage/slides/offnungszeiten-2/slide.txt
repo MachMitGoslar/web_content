@@ -186,7 +186,7 @@ Overlay-color: #e00808
 
 ----
 
-Overlay-opacity: 100
+Overlay-opacity: 75
 
 ----
 
