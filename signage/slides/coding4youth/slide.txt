@@ -6,10 +6,6 @@ Slide-type: template
 
 ----
 
-Content-layout: 
-
-----
-
 Canva-embed-url: 
 
 ----
@@ -59,6 +55,10 @@ Template-highlight:
 ----
 
 Template-footer: 
+
+----
+
+Template-items: 
 
 ----
 
@@ -134,14 +134,6 @@ Tree-seconds-per-greeting: 6
 
 ----
 
-Duration-mode: auto
-
-----
-
-Duration-override: 15
-
-----
-
 Transition: fade
 
 ----
@@ -158,6 +150,10 @@ Bg-image:
 
 ----
 
+Bg-size: cover
+
+----
+
 Bg-video: 
 
 ----
@@ -166,7 +162,11 @@ Bg-color:
 
 ----
 
-Bg-size: cover
+Color-scheme: light
+
+----
+
+Overlay-preset: strong
 
 ----
 
@@ -186,11 +186,15 @@ Overlay-strength:
 
 ----
 
-Color-scheme: dark
+Content-layout: 
 
 ----
 
-Overlay-preset: none
+Duration-mode: auto
+
+----
+
+Duration-override: 15
 
 ----
 
