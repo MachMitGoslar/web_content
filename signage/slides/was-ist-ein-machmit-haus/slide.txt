@@ -188,7 +188,7 @@ Color-scheme: light
 
 ----
 
-Overlay-preset: none
+Overlay-preset: strong
 
 ----
 
