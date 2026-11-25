@@ -10,10 +10,6 @@ Orientation: vertical
 
 ----
 
-Status: true
-
-----
-
 Assigned-channel: signage/channels/front
 
 ----
@@ -48,7 +44,7 @@ Active-times:
 
 ----
 
-Standby-mode: custom
+Standby-mode: logo
 
 ----
 
@@ -102,6 +98,10 @@ Pending-requests:
     10_15_7) AppleWebKit/605.1.15 (KHTML,
     like Gecko) Version/18.6 Safari/605.1.15
   requested_at: 2026-11-19 12:03:42
+
+----
+
+Status: true
 
 ----
 
