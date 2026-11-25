@@ -6,10 +6,6 @@ Slide-type: template
 
 ----
 
-Content-layout: 
-
-----
-
 Canva-embed-url: 
 
 ----
@@ -23,6 +19,10 @@ Template-title: Goslar APP #DevTalk
 ----
 
 Template-subtitle: Entwickeln wir gemeinsam die Goslar App weiter
+
+----
+
+Template-recurrence: jeden Donnerstag
 
 ----
 
@@ -42,7 +42,7 @@ Template-location: Foyer
 
 ----
 
-Template-label: 
+Template-label: Programm
 
 ----
 
@@ -55,6 +55,10 @@ Template-highlight:
 ----
 
 Template-footer: 
+
+----
+
+Template-items: 
 
 ----
 
@@ -106,11 +110,27 @@ Calendar-max-events: 5
 
 ----
 
-Duration-mode: auto
+Tree-title: 
 
 ----
 
-Duration-override: 15
+Tree-subtitle: 
+
+----
+
+Tree-form-link: 
+
+----
+
+Tree-qr-label: 
+
+----
+
+Tree-visible-balls: 
+
+----
+
+Tree-seconds-per-greeting: 
 
 ----
 
@@ -130,11 +150,23 @@ Bg-image:
 
 ----
 
+Bg-size: cover
+
+----
+
 Bg-video: 
 
 ----
 
-Bg-size: cover
+Bg-color: 
+
+----
+
+Color-scheme: light
+
+----
+
+Overlay-preset: none
 
 ----
 
@@ -150,11 +182,19 @@ Overlay-gradient: none
 
 ----
 
-Color-scheme: light
+Overlay-strength: 
 
 ----
 
-Overlay-preset: none
+Content-layout: 
+
+----
+
+Duration-mode: auto
+
+----
+
+Duration-override: 15
 
 ----
 
