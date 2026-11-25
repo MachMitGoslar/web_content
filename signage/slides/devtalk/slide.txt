@@ -142,11 +142,11 @@ Transition-duration: 1
 
 ----
 
-Bg-type: color
+Bg-type: image
 
 ----
 
-Bg-image: 
+Bg-image: - file://3nr4iwiqtrftgrsb
 
 ----
 
@@ -166,7 +166,7 @@ Color-scheme: light
 
 ----
 
-Overlay-preset: none
+Overlay-preset: custom
 
 ----
 
@@ -174,11 +174,11 @@ Overlay-color: #fff
 
 ----
 
-Overlay-opacity: 75
+Overlay-opacity: 80
 
 ----
 
-Overlay-gradient: none
+Overlay-gradient: radial
 
 ----
 
