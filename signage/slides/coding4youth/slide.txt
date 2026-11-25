@@ -42,7 +42,7 @@ Template-location: Foyer
 
 ----
 
-Template-label: 
+Template-label: Programm heute
 
 ----
 
