@@ -164,11 +164,11 @@ Transition-duration: 1
 
 ----
 
-Bg-type: color
+Bg-type: image
 
 ----
 
-Bg-image: 
+Bg-image: - file://ec0kauafwropgbxc
 
 ----
 
