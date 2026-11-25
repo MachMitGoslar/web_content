@@ -6,15 +6,11 @@ Slide-type: template
 
 ----
 
-Content-layout: 
-
-----
-
 Canva-embed-url: 
 
 ----
 
-Template-preset: compact_info
+Template-preset: list
 
 ----
 
@@ -59,6 +55,32 @@ Template-highlight:
 ----
 
 Template-footer: 
+
+----
+
+Template-items:
+
+- 
+  meta: offene Sprechstunde
+  title: "Let's talk about"
+  text: 'Zwischen 13:00 - 18:00 Uhr laden wir euch von montags - freitags zum sprechen, kritisieren, träumen, brainstormen oder informieren ein. Komm einfach herein'
+- 
+  meta: Projekte
+  title: Gemeinsam erreichen wir mehr
+  text: >
+    Du hast eine Idee die uns alle
+    weiterbringen kann? Dann sprich uns an.
+    Wir helfen dir dabei deine Ideen
+    voranzutreiben. Mit Unterstützung,
+    Netzwerk oder Power
+- 
+  meta: mitmachen
+  title: Dabei sein
+  text: >
+    Viele Projekte, Gruppen und Ideen werden
+    in diesem Haus schon umgesetzt.
+    Vielleicht ist das Passende für dich
+    sogar schon dabei
 
 ----
 
@@ -134,14 +156,6 @@ Tree-seconds-per-greeting: 6
 
 ----
 
-Duration-mode: auto
-
-----
-
-Duration-override: 15
-
-----
-
 Transition: fade
 
 ----
@@ -158,6 +172,10 @@ Bg-image:
 
 ----
 
+Bg-size: cover
+
+----
+
 Bg-video: 
 
 ----
@@ -166,7 +184,11 @@ Bg-color: #fff
 
 ----
 
-Bg-size: cover
+Color-scheme: light
+
+----
+
+Overlay-preset: none
 
 ----
 
@@ -186,11 +208,15 @@ Overlay-strength: 60
 
 ----
 
-Color-scheme: light
+Content-layout: 
 
 ----
 
-Overlay-preset: none
+Duration-mode: auto
+
+----
+
+Duration-override: 15
 
 ----
 
