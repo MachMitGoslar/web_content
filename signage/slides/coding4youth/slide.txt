@@ -46,7 +46,7 @@ Template-label: Programm heute
 
 ----
 
-Template-message: 
+Template-message: Programm heute
 
 ----
 
@@ -54,7 +54,7 @@ Template-highlight:
 
 ----
 
-Template-footer: 
+Template-footer: Programm heute
 
 ----
 
