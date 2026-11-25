@@ -6,10 +6,6 @@ Slide-type: christmas_tree
 
 ----
 
-Content-layout: 
-
-----
-
 Canva-embed-url: 
 
 ----
@@ -59,6 +55,10 @@ Template-highlight:
 ----
 
 Template-footer: 
+
+----
+
+Template-items: 
 
 ----
 
@@ -134,14 +134,6 @@ Tree-seconds-per-greeting: 6
 
 ----
 
-Duration-mode: manual
-
-----
-
-Duration-override: 120
-
-----
-
 Transition: fade
 
 ----
@@ -158,6 +150,10 @@ Bg-image: - file://vfkjumypumw5e4vl
 
 ----
 
+Bg-size: cover
+
+----
+
 Bg-video: 
 
 ----
@@ -166,7 +162,11 @@ Bg-color:
 
 ----
 
-Bg-size: cover
+Color-scheme: 
+
+----
+
+Overlay-preset: custom
 
 ----
 
@@ -174,7 +174,7 @@ Overlay-color: #41bc00
 
 ----
 
-Overlay-opacity: 85
+Overlay-opacity: 100
 
 ----
 
@@ -186,11 +186,15 @@ Overlay-strength: 60
 
 ----
 
-Color-scheme: 
+Content-layout: 
 
 ----
 
-Overlay-preset: custom
+Duration-mode: manual
+
+----
+
+Duration-override: 120
 
 ----
 
