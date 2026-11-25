@@ -188,7 +188,7 @@ Color-scheme: light
 
 ----
 
-Overlay-preset: strong
+Overlay-preset: custom
 
 ----
 
@@ -196,7 +196,7 @@ Overlay-color: #fff
 
 ----
 
-Overlay-opacity: 100
+Overlay-opacity: 90
 
 ----
 
