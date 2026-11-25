@@ -178,7 +178,7 @@ Overlay-opacity: 95
 
 ----
 
-Overlay-gradient: to-bottom
+Overlay-gradient: to-top
 
 ----
 
