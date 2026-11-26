@@ -181,7 +181,7 @@ Overlay-color: #10100f
 
 ----
 
-Overlay-opacity: 58
+Overlay-opacity: 0
 
 ----
 
