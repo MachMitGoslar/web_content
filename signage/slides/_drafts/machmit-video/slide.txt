@@ -82,7 +82,7 @@ Video-muted: true
 
 ----
 
-Video-loop: false
+Video-loop: true
 
 ----
 
