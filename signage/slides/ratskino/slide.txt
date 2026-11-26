@@ -14,7 +14,7 @@ Template-preset: image
 
 ----
 
-Template-title: Ratskino
+Template-title: 
 
 ----
 
