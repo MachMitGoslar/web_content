@@ -1,12 +1,68 @@
-Title: MachMit! Video
+Title: Lagerfeuer
 
 ----
 
-Slide-type: template
+Slide-type: video
 
 ----
 
-Video-source: upload
+Canva-embed-url: 
+
+----
+
+Template-preset: 
+
+----
+
+Template-title: 
+
+----
+
+Template-subtitle: 
+
+----
+
+Template-recurrence: 
+
+----
+
+Template-date: 
+
+----
+
+Template-time: 
+
+----
+
+Template-end-time: 
+
+----
+
+Template-location: 
+
+----
+
+Template-label: 
+
+----
+
+Template-message: 
+
+----
+
+Template-highlight: 
+
+----
+
+Template-footer: 
+
+----
+
+Template-items: 
+
+----
+
+Video-source: embed
 
 ----
 
@@ -14,7 +70,7 @@ Video-file:
 
 ----
 
-Video-embed: 
+Video-embed: https://www.youtube.com/watch?v=HiZcNXbfsms
 
 ----
 
@@ -54,11 +110,27 @@ Calendar-max-events: 5
 
 ----
 
-Duration-mode: auto
+Tree-title: 
 
 ----
 
-Duration-override: 15
+Tree-subtitle: 
+
+----
+
+Tree-form-link: 
+
+----
+
+Tree-qr-label: 
+
+----
+
+Tree-visible-balls: 
+
+----
+
+Tree-seconds-per-greeting: 
 
 ----
 
@@ -78,11 +150,23 @@ Bg-image:
 
 ----
 
+Bg-size: cover
+
+----
+
 Bg-video: 
 
 ----
 
-Bg-size: cover
+Bg-color: 
+
+----
+
+Color-scheme: 
+
+----
+
+Overlay-preset: 
 
 ----
 
@@ -98,20 +182,28 @@ Overlay-gradient: none
 
 ----
 
-Template-preset: image
+Overlay-strength: 
 
 ----
 
-Template-title: 
+Duration-mode: auto
 
 ----
 
-Color-scheme: 
-
-----
-
-Overlay-preset: none
+Duration-override: 15
 
 ----
 
 Uuid: ftwmkvdvs6nubmsk
+
+----
+
+Content-layout: 
+
+----
+
+Bg-position: center
+
+----
+
+Overlay-enabled: true
