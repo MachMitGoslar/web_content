@@ -1,4 +1,4 @@
-Alt: 
+Alt: Seitenansicht des Goslarer Rathaus bei Tag
 
 ----
 
@@ -6,19 +6,26 @@ Tags:
 
 ----
 
-Caption: 
+Caption:
+
+Elmar Arnhold, CC-BY-SA 4.0
+Nordfassade Fachwerkbau (2021)
 
 ----
 
-Photographer: 
+Photographer: Elmar Arnhold
 
 ----
 
-License: 
+License: CC BY-SA 4.0
 
 ----
 
 Link: 
+
+----
+
+Source-hash: 3806b0cee6cdcf53d787be97960edf1151d9a206
 
 ----
 
