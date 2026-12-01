@@ -2,7 +2,7 @@ Title: Zukunftsfest 2026 - Es war ein toller Tag!
 
 ----
 
-Project-start-date: 
+Project-start-date: 2026-09-26
 
 ----
 
@@ -14,11 +14,15 @@ Project-status-from:
 
 ----
 
-Project-status-to: 
+Project-status-to: abgeschlossen
 
 ----
 
-Image: 
+Image: - file://xedcair3xnltggse
+
+----
+
+Image-focus: 49% 55%
 
 ----
 
@@ -26,7 +30,7 @@ Headline:
 
 ----
 
-Description: 
+Description: <p>Mit über 30 Ständen und bei strahlendem Sonnenschein war das Zukunftsfest 2026 ein voller Erfolg! Live-Musik, zahlreiche Mitmachaktionen für Kinder und Jugendliche sowie eine Stempelaktion sorgten für ein abwechslungsreiches Programm.</p><p>Unser Ziel war es, den Menschen in der Stadt die vielfältigen Angebote rund um das Thema Nachhaltigkeit näherzubringen und zu zeigen, welche Organisationen, Vereine und Initiativen sich in diesem Bereich engagieren.</p><p>Besonders gefreut hat uns, dass wir in diesem Jahr noch mehr Ausstellerinnen und Aussteller als im vergangenen Jahr begrüßen durften und auch die Zahl der Besucherinnen und Besucher deutlich gestiegen ist.</p><p>Das Zukunftsfest war eine rundum gelungene Veranstaltung und ein schönes Beispiel für die erfolgreiche Zusammenarbeit zwischen dem MachMit!Team, der Klimaschutzmanagerin des Landkreises und der Kreisvolkshochschule.</p>
 
 ----
 
