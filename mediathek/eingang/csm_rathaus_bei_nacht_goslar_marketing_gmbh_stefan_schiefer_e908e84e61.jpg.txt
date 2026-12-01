@@ -27,3 +27,7 @@ Uuid: gzbox9hyn1dwtcqj
 ----
 
 Template: mediathek-image
+
+----
+
+Source-hash: 28a5bbb83f13eb8b3d631cd7e0dd9e38ea367de0
