@@ -42,7 +42,7 @@ Team: - page://nptsef9geyexw0gz
 
 ----
 
-Show-project-step-pictures: false
+Show-project-step-pictures: true
 
 ----
 
