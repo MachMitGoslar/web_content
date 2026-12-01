@@ -27,3 +27,7 @@ Uuid: n9iwwlhsucqyfxxn
 ----
 
 Template: mediathek-image
+
+----
+
+Source-hash: 6c3464d28b4e8069d7be1f448e88fb9facaa5ae1
