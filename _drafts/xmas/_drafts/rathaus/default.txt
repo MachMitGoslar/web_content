@@ -2,15 +2,15 @@ Title: Rathaus
 
 ----
 
-Cover: 
+Cover: - file://lk4yb1okciot42qq
 
 ----
 
-Headline: 
+Headline: Rathaus
 
 ----
 
-Subheadline: 
+Subheadline: Das Wahrzeichen im Herzen der Stadt
 
 ----
 
@@ -18,7 +18,7 @@ Text:
 
 ----
 
-Layout: 
+Layout: [{"attrs":{"publish_date":"","end_date":""},"columns":[{"blocks":[{"content":{"text":"<p>Das historische Rathaus im Herzen der Altstadt ist das Zuhause der Tourist-Information inklusive dem Stadtmarketing und eines Welterbe-Infozentrums.&nbsp;</p>"},"id":"c746c171-7b98-48de-9a8f-c9cca2a0cdd5","isHidden":false,"type":"text"}],"id":"3785ec33-13fa-411a-8178-cac7a9bcb6cc","width":"1/1"}],"id":"54011901-9c45-4997-aaf9-9945dbaa3a2e"}]
 
 ----
 
