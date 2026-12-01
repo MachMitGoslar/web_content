@@ -27,3 +27,7 @@ Uuid: xedcair3xnltggse
 ----
 
 Template: mediathek-image
+
+----
+
+Source-hash: 562440b01ecb487ec200f3edc9c87ce702b41335
