@@ -18,7 +18,7 @@ Text:
 
 ----
 
-Layout: [{"attrs":{"publish_date":"","end_date":""},"columns":[{"blocks":[{"content":{"text":"<p>Das historische Rathaus im Herzen der Altstadt ist das Zuhause der Tourist-Information inklusive dem Stadtmarketing und eines Welterbe-Infozentrums.&nbsp;</p>"},"id":"c746c171-7b98-48de-9a8f-c9cca2a0cdd5","isHidden":false,"type":"text"}],"id":"3785ec33-13fa-411a-8178-cac7a9bcb6cc","width":"1/1"}],"id":"54011901-9c45-4997-aaf9-9945dbaa3a2e"}]
+Layout: [{"attrs":{"publish_date":"","end_date":""},"columns":[{"blocks":[{"content":{"text":"<p>Das historische Rathaus im Herzen der Altstadt ist das Zuhause der Tourist-Information inklusive dem Stadtmarketing und eines Welterbe-Infozentrums.&nbsp;</p>"},"id":"c746c171-7b98-48de-9a8f-c9cca2a0cdd5","isHidden":false,"type":"text"}],"id":"3785ec33-13fa-411a-8178-cac7a9bcb6cc","width":"1/1"}],"id":"54011901-9c45-4997-aaf9-9945dbaa3a2e"},{"attrs":{"publish_date":"","end_date":""},"columns":[{"blocks":[{"content":{"level":"h2","text":"Das Original"},"id":"9cb110fa-1c06-4451-aaee-1e36f786873c","isHidden":false,"type":"heading"}],"id":"5bf8afae-023e-4f56-a70f-d7089d1a5fdc","width":"1/2"},{"blocks":[{"content":{"location":"kirby","image":["file://gzbox9hyn1dwtcqj"],"image_focus":null,"src":"","alt":"Das Goslarer Rathaus in der Abenddämmerung mit Beleuchtung","caption":"","link":"","ratio":"16/9","crop":"false"},"id":"5e3719c0-bad2-4039-badc-85ebfb9c5a86","isHidden":false,"type":"image"}],"id":"5766f4d9-83d5-44da-a4fa-0a6458838a56","width":"1/2"}],"id":"68fd63dc-acc7-4b3e-bede-77284a337fcb"}]
 
 ----
 
