@@ -2,23 +2,23 @@ Title: Xmas
 
 ----
 
-Cover: 
+Cover: - file://4yzgmr0u23vrvzxn
 
 ----
 
-Headline: 
+Headline: Lebkuchenhäuser bauen mit der ganzen Familie
 
 ----
 
-Subheadline: 
+Subheadline: Bau dir dein eigenes Haus aus Lebkuchen in Gesellschaft am 18.12.26
 
 ----
 
-Text: 
+Text: <p>Am 18.12.26 gestalten wir zusammen in geselliger Runde unsere eigenen Lebkuchenhäuser. Mehr Infos zur Anmeldung folgen in Kürze...</p>
 
 ----
 
-Layout: 
+Layout: [{"attrs":{"publish_date":"","end_date":""},"columns":[{"blocks":[{"content":{"text":""},"id":"62f8461e-f217-4247-a393-9f8d18a293d3","isHidden":false,"type":"text"}],"id":"7f6fe517-b237-496a-a158-adcd3d63d3ec","width":"1/1"}],"id":"1aafaa4f-85db-40df-890e-e5e017ce71d2"}]
 
 ----
 
