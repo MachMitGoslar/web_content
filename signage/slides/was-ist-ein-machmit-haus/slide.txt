@@ -84,6 +84,22 @@ Template-items:
 
 ----
 
+Template-kpis: 
+
+----
+
+Template-meter-style: 
+
+----
+
+Template-meter-scale: 
+
+----
+
+Template-meters: 
+
+----
+
 Video-source: upload
 
 ----
@@ -156,7 +172,7 @@ Tree-seconds-per-greeting: 6
 
 ----
 
-Transition: fade
+Transition: slide
 
 ----
 
