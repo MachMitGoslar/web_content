@@ -10,10 +10,6 @@ Orientation: horizontal
 
 ----
 
-Status: true
-
-----
-
 Assigned-channel: signage/channels/aktuelle-veranstaltungen-und-projekte
 
 ----
@@ -55,18 +51,15 @@ Pending-requests:
 
 ----
 
+Status: true
+
+----
+
 Uuid: e36m89tno9zfkgps
 
 ----
 
-Whitelist:
-
-- 
-  uuid: b3516754-8d20-4f6f-b08d-a972cee00e1f
-  ip: 185.238.219.66
-  label: Device b3516754
-  approved_at: 2026-09-23 10:57:10
-  approved_by: stuff@stuffdev.de
+Whitelist: 
 
 ----
 
