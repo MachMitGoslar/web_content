@@ -28,12 +28,48 @@ location:
   postcode: "38640"
   address: Markt
   osm: 11675678215
-distance: 463
+distance: 100
 organizers: "19"
 
 ----
 
 Blocks: 
+
+----
+
+Cta-modal-enabled: false
+
+----
+
+Cta-modal-headline: 
+
+----
+
+Cta-modal-text: 
+
+----
+
+Cta-modal-continue-text: 
+
+----
+
+Cta-modal-continue-url: 
+
+----
+
+Seo-title: 
+
+----
+
+Seo-description: 
+
+----
+
+Social-image: 
+
+----
+
+Robots: 
 
 ----
 
