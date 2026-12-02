@@ -119,6 +119,12 @@ Whitelist:
   label: Device 4b1c57d7
   approved_at: 2026-11-25 11:33:12
   approved_by: stuff@stuffdev.de
+- 
+  uuid: c6aae8be-6ca8-42a3-b762-2c98447a40e6
+  ip: ""
+  label: Device c6aae8be
+  approved_at: 2026-12-02 12:41:24
+  approved_by: stuff@stuffdev.de
 
 ----
 
