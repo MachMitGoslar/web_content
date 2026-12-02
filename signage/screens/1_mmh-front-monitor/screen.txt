@@ -125,6 +125,12 @@ Whitelist:
   label: Device c6aae8be
   approved_at: 2026-12-02 12:41:24
   approved_by: stuff@stuffdev.de
+- 
+  uuid: f68d013a-bf1a-4830-8f8b-50c656931c71
+  ip: 185.238.219.90
+  label: Device f68d013a
+  approved_at: 2026-12-02 17:39:57
+  approved_by: stuff@stuffdev.de
 
 ----
 
