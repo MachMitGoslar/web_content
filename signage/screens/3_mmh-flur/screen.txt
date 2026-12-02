@@ -73,6 +73,12 @@ Whitelist:
   label: Device 5eabac62
   approved_at: 2026-12-02 12:41:33
   approved_by: stuff@stuffdev.de
+- 
+  uuid: aa5603c4-5cd8-4e95-8ffb-e1f29a4f7886
+  ip: 185.238.219.90
+  label: Device aa5603c4
+  approved_at: 2026-12-02 12:45:31
+  approved_by: stuff@stuffdev.de
 
 ----
 
