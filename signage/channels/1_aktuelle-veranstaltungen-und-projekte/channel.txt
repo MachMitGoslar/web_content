@@ -63,7 +63,7 @@ Slides:
 - 
   slide:
     - page://z95rcnfzcdkd9zbc
-  duration: 60
+  duration: 10
 
 ----
 
