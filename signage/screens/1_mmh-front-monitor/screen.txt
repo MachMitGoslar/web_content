@@ -131,6 +131,12 @@ Whitelist:
   label: Device f68d013a
   approved_at: 2026-12-02 17:39:57
   approved_by: stuff@stuffdev.de
+- 
+  uuid: 560f52ef-322c-4c32-828a-85dd59b86d23
+  ip: 185.238.219.66
+  label: Device 560f52ef
+  approved_at: 2026-12-02 18:58:59
+  approved_by: stuff@stuffdev.de
 
 ----
 
