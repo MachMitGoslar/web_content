@@ -6,6 +6,10 @@ Cover: - file://9sqzfq6xw3q3q9ev
 
 ----
 
+Cover-focus: 67% 50%
+
+----
+
 Headline: Weihnachtszeit im MachMit!Haus
 
 ----
@@ -14,7 +18,7 @@ Subheadline: Was euch zur Weihnachtszeit erwartet
 
 ----
 
-Project-status: in Vorbereitung
+Project-status: aktiv
 
 ----
 
