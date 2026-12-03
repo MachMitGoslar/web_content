@@ -1,0 +1,53 @@
+Title: Weihnachten GMG
+
+----
+
+Channel-id: 
+
+----
+
+Description: 
+
+----
+
+Default-bg-image: 
+
+----
+
+Default-bg-video: 
+
+----
+
+Default-bg-color: #000000
+
+----
+
+Default-color-scheme: dark
+
+----
+
+Default-overlay-preset: soft
+
+----
+
+Default-overlay-color: #000000
+
+----
+
+Default-overlay-opacity: 40
+
+----
+
+Default-overlay-gradient: none
+
+----
+
+Default-overlay-strength: 60
+
+----
+
+Slides: 
+
+----
+
+Uuid: uqoodavozfqg0f3t
