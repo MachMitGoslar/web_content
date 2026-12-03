@@ -182,7 +182,7 @@ Color-scheme:
 
 ----
 
-Overlay-preset: soft
+Overlay-preset: none
 
 ----
 
