@@ -10,7 +10,7 @@ Canva-embed-url:
 
 ----
 
-Template-preset: event_focus
+Template-preset: image
 
 ----
 
