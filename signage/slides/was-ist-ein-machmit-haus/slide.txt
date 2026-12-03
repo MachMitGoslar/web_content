@@ -46,7 +46,7 @@ Template-label: Info
 
 ----
 
-Template-message: Wir verstehen uns als Anlaufstelle für Bürgerinnen und Bürger in Goslar. Kommt mit eurer Stadt ins Gespräch... denn gemeinsam machen wir Stadt besser!
+Template-message: Wir verstehen uns als Anlaufstelle für Bürgerinnen und Bürger in Goslar. Kommt mit eurer Stadt ins Gespräch... denn gemeinsam machen wir die Stadt besser!
 
 ----
 
