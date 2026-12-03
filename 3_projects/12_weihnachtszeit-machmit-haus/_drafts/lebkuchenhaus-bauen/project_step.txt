@@ -26,11 +26,11 @@ Headline:
 
 ----
 
-Description: 
+Description: <p>Heute starten wir in die Planung für unser großes Lebkuchenhaus-Bauen! Gemeinsam mit Familie &amp; Freunden möchten wir am letzten Freitag vor Heiligabend Lebkuchenhäuser bauen. Vielleicht schaffen wir gemeinsam sogar eine ganze Stadt?</p><p>Seid gespannt – schon bald gibt es weitere Infos und alle Details zur Anmeldung!</p><p>Wir freuen uns auf euch!&nbsp;</p>
 
 ----
 
-Tags: 
+Tags: Lebkuchen, Haus, MachMit, gemeinsam
 
 ----
 
