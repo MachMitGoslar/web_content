@@ -46,7 +46,16 @@ Default-overlay-strength: 60
 
 ----
 
-Slides: 
+Slides:
+
+- 
+  slide:
+    - page://lqs57srvansh8uxs
+  duration: ""
+- 
+  slide:
+    - page://zf6ij7kouvdq9jhj
+  duration: ""
 
 ----
 
