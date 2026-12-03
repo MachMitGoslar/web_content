@@ -2,15 +2,15 @@ Title: Lebkuchenhaus bauen
 
 ----
 
-Project-start-date: 
+Project-start-date: 2026-12-18
 
 ----
 
-Project-start-time: 
+Project-start-time: 16:00:00
 
 ----
 
-Project-status-from: 
+Project-status-from: in Planung
 
 ----
 
@@ -18,7 +18,7 @@ Project-status-to: in Vorbereitung
 
 ----
 
-Image: 
+Image: - file://4yzgmr0u23vrvzxn
 
 ----
 
