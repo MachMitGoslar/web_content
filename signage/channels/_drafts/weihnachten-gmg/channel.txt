@@ -2,7 +2,7 @@ Title: Weihnachten GMG
 
 ----
 
-Channel-id: 
+Channel-id: xmas
 
 ----
 
