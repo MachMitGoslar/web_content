@@ -2,7 +2,7 @@ Title: Horoskope
 
 ----
 
-Slide-type: template
+Slide-type: horoscope
 
 ----
 
@@ -147,6 +147,30 @@ Tree-visible-balls: 6
 ----
 
 Tree-seconds-per-greeting: 6
+
+----
+
+Horoscope-signs-per-round: 2
+
+----
+
+Horoscope-seconds-per-sign: 15
+
+----
+
+Horoscope-qr: true
+
+----
+
+Horoscope-qr-link: 
+
+----
+
+Horoscope-qr-title: 
+
+----
+
+Horoscope-qr-text: 
 
 ----
 
