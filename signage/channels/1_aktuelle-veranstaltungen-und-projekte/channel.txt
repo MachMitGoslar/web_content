@@ -64,6 +64,10 @@ Slides:
   slide:
     - page://z95rcnfzcdkd9zbc
   duration: 10
+- 
+  slide:
+    - page://wohaeshhj5ndm0aw
+  duration: 15
 
 ----
 
