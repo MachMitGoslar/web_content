@@ -154,7 +154,7 @@ Horoscope-signs-per-round: 2
 
 ----
 
-Horoscope-seconds-per-sign: 15
+Horoscope-seconds-per-sign: 10
 
 ----
 
