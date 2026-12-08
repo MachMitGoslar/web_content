@@ -22,11 +22,11 @@ Image: - file://4yzgmr0u23vrvzxn
 
 ----
 
-Headline: 
+Headline: <p>Gemeinsames Lebkuchenhaus bauen im MachMit!Haus</p>
 
 ----
 
-Description: <p>Heute starten wir in die Planung für unser großes Lebkuchenhaus-Bauen! Gemeinsam mit Familie &amp; Freunden möchten wir am letzten Freitag vor Heiligabend Lebkuchenhäuser bauen. Vielleicht schaffen wir gemeinsam sogar eine ganze Lebkuchen-Stadt?</p><p>Seid gespannt – schon bald gibt es weitere Infos und alle Details zur Anmeldung!</p><p>Wir freuen uns auf euch!&nbsp;</p>
+Description: <p><strong>Lebkuchenhaus-Bau trifft Stadtplanung: Wir zoomen in den Bebauungsplan!</strong></p><p>Du wolltest schon immer wissen, was hinter den Linien und Zahlen eines Bebauungsplans steckt – und hast gleichzeitig Lust auf weihnachtliche Kreativität? Dann bist du bei unserem besonderen Lebkuchen Bau-Event genau richtig!</p><p>Gemeinsam mit der Stadtplanung werfen wir einen Blick in einen echten Bebauungsplan.</p><p>Statt trockener Theorie wird es bei uns aber richtig lecker.</p><p>Dabei verbinden wir Spaß mit echtem Praxiswissen:</p><ul><li><p><strong>B-Plan verständlich gemacht:</strong> Eine Ansprechperson aus der Stadtplanung zeigt vor Ort, was ein Bebauungsplan für die Praxis vorgibt.</p></li><li><p><strong>Gemeinsam bauen:</strong> Mit Zuckerguss, Süßigkeiten und Teamgeist setzen wir die Vorgaben des Plans in die Tat um, oder auch nicht.&nbsp;</p></li></ul><p><strong>Alle Infos auf einen Blick:</strong></p><ul><li><p><strong>Wann:</strong> Freitag, 18. Dezember 2026, von 16:00 bis 18:00 Uhr</p></li><li><p><strong>Anmeldung:</strong> Da die Plätze für die Bausätze begrenzt sind, bitten wir um eine kurze Anmeldung  an machmit@goslar.de</p></li></ul><p>Komm vorbei und werde zum Lebkuchen-Architekten.</p>
 
 ----
 
