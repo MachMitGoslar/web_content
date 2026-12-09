@@ -206,7 +206,7 @@ Color-scheme: dark
 
 ----
 
-Overlay-preset: fade_bottom
+Overlay-preset: fade_left
 
 ----
 
