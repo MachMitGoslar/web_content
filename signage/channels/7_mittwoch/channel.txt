@@ -26,7 +26,7 @@ Default-color-scheme: dark
 
 ----
 
-Default-overlay-preset: strong
+Default-overlay-preset: none
 
 ----
 
