@@ -40,7 +40,11 @@ Active-times:
 - 
   start: 08:00:00
   end: 18:00:00
-  days: mon, tue, wed, thu, fri
+  days: mon, tue, fri
+- 
+  start: 08:00:00
+  end: 22:00:00
+  days: wed, thu
 
 ----
 
