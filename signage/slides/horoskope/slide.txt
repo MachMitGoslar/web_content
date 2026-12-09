@@ -162,7 +162,7 @@ Horoscope-qr: true
 
 ----
 
-Horoscope-qr-link: 
+Horoscope-qr-link: page://fFcW7L3qjDulOCl1
 
 ----
 
