@@ -14,7 +14,24 @@ Assigned-channel: signage/channels/aktuelle-veranstaltungen-und-projekte
 
 ----
 
-Channel-schedule: 
+Channel-schedule:
+
+- 
+  channel: signage/channels/donnerstag
+  mode: add
+  days: thu
+  date_start: 2026-12-01
+  date_end: ""
+  time_start: ""
+  time_end: ""
+- 
+  channel: signage/channels/mittwoch
+  mode: add
+  days: wed
+  date_start: 2026-12-01
+  date_end: ""
+  time_start: ""
+  time_end: ""
 
 ----
 
