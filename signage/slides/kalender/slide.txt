@@ -114,7 +114,7 @@ Calendar-pages:
 
 ----
 
-Calendar-layout: agenda
+Calendar-layout: grid
 
 ----
 
