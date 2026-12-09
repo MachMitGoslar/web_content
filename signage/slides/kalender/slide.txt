@@ -114,15 +114,15 @@ Calendar-pages:
 
 ----
 
-Calendar-layout: grid
+Calendar-layout: agenda
 
 ----
 
-Calendar-range: week
+Calendar-range: month
 
 ----
 
-Calendar-max-events: 6
+Calendar-max-events: 8
 
 ----
 
