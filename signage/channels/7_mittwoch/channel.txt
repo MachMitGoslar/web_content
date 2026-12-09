@@ -22,11 +22,11 @@ Default-bg-color: #fff
 
 ----
 
-Default-color-scheme: light
+Default-color-scheme: dark
 
 ----
 
-Default-overlay-preset: custom
+Default-overlay-preset: strong
 
 ----
 
