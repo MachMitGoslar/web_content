@@ -182,11 +182,11 @@ Transition-duration: 1
 
 ----
 
-Bg-type: none
+Bg-type: image
 
 ----
 
-Bg-image: 
+Bg-image: - file://3nr4iwiqtrftgrsb
 
 ----
 
@@ -202,7 +202,7 @@ Bg-color:
 
 ----
 
-Color-scheme: 
+Color-scheme: light
 
 ----
 
