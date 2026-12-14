@@ -234,6 +234,24 @@ Onboarding-requests:
   approved_by: stuff@stuffdev.de
   denied_at: ""
 - 
+  uuid: 8ae7a192-514f-46f5-ae44-0ef71d008021
+  ip: 57.141.20.55
+  backend: https://machmit.goslar.de
+  url: https://machmit.goslar.de/signage
+  user_agent: >
+    Mozilla/5.0 (Macintosh; Intel Mac OS X
+    10_15_7) AppleWebKit/537.36 (KHTML, like
+    Gecko) Chrome/145.0.0.0 Safari/537.36
+    (compatible; meta-externalagent/1.1
+    (+https://developers.facebook.com/docs/sharing/webmasters/crawler))
+  status: pending
+  assigned_screen: ""
+  requested_at: 2026-12-13 04:50:49
+  last_seen_at: 2026-12-13 04:50:49
+  approved_at: ""
+  approved_by: ""
+  denied_at: ""
+- 
   uuid: 560f52ef-322c-4c32-828a-85dd59b86d23
   ip: 185.238.219.66
   backend: https://machmit.goslar.de
