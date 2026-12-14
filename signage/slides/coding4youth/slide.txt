@@ -6,10 +6,6 @@ Slide-type: template
 
 ----
 
-Content-layout: 
-
-----
-
 Canva-embed-url: 
 
 ----
@@ -18,15 +14,15 @@ Template-preset: event_focus
 
 ----
 
-Template-theme: light
-
-----
-
 Template-title: Coding4Youth
 
 ----
 
 Template-subtitle: offener Coding Space für Nachwuchs-Coder ab 10 Jahren
+
+----
+
+Template-recurrence: immer mittwochs
 
 ----
 
@@ -46,11 +42,11 @@ Template-location: Foyer
 
 ----
 
-Template-label: 
+Template-label: Programm heute
 
 ----
 
-Template-message: 
+Template-message: Programm heute
 
 ----
 
@@ -58,11 +54,27 @@ Template-highlight:
 
 ----
 
-Template-footer: 
+Template-footer: Programm heute
 
 ----
 
-Template-image: 
+Template-items: 
+
+----
+
+Template-kpis: 
+
+----
+
+Template-meter-style: 
+
+----
+
+Template-meter-scale: 
+
+----
+
+Template-meters: 
 
 ----
 
@@ -138,11 +150,27 @@ Tree-seconds-per-greeting: 6
 
 ----
 
-Duration-mode: auto
+Horoscope-signs-per-round: 
 
 ----
 
-Duration-override: 15
+Horoscope-seconds-per-sign: 
+
+----
+
+Horoscope-qr: false
+
+----
+
+Horoscope-qr-link: 
+
+----
+
+Horoscope-qr-title: 
+
+----
+
+Horoscope-qr-text: 
 
 ----
 
@@ -154,19 +182,11 @@ Transition-duration: 1
 
 ----
 
-Bg-type: none
+Bg-type: image
 
 ----
 
-Bg-image: 
-
-----
-
-Bg-video: 
-
-----
-
-Bg-position: focus
+Bg-image: - file://3nr4iwiqtrftgrsb
 
 ----
 
@@ -174,11 +194,23 @@ Bg-size: cover
 
 ----
 
-Overlay-enabled: true
+Bg-video: 
 
 ----
 
-Overlay-color: #000000
+Bg-color: 
+
+----
+
+Color-scheme: dark
+
+----
+
+Overlay-preset: strong
+
+----
+
+Overlay-color: #fff
 
 ----
 
@@ -187,6 +219,22 @@ Overlay-opacity: 40
 ----
 
 Overlay-gradient: none
+
+----
+
+Overlay-strength: 
+
+----
+
+Content-layout: 
+
+----
+
+Duration-mode: auto
+
+----
+
+Duration-override: 15
 
 ----
 

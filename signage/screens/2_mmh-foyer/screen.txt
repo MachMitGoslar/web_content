@@ -6,11 +6,7 @@ Screen-id: 3
 
 ----
 
-Orientation: horizontal
-
-----
-
-Status: true
+Orientation: vertical
 
 ----
 
@@ -21,10 +17,18 @@ Assigned-channel: signage/channels/allgemein
 Channel-schedule:
 
 - 
-  channel: signage/channels/machmit-geburtstag
+  channel: signage/channels/donnerstag
   mode: add
   days: thu
-  date_start: 2026-11-19
+  date_start: 2026-12-01
+  date_end: ""
+  time_start: ""
+  time_end: ""
+- 
+  channel: signage/channels/mittwoch
+  mode: add
+  days: wed
+  date_start: 2026-12-01
   date_end: ""
   time_start: ""
   time_end: ""
@@ -36,7 +40,15 @@ Active-times:
 - 
   start: 08:00:00
   end: 22:00:00
-  days: mon, tue, wed, thu, fri
+  days: mon, tue, fri
+- 
+  start: 08:00:00
+  end: 22:00:00
+  days: wed
+- 
+  start: 08:00:00
+  end: 21:00:00
+  days: thu
 
 ----
 
@@ -73,6 +85,10 @@ Pending-requests:
 
 ----
 
+Status: true
+
+----
+
 Uuid: uh4rkbaodconxyti
 
 ----
@@ -90,12 +106,6 @@ Whitelist:
   ip: 185.238.219.106
   label: Device c6580f59
   approved_at: 2026-10-14 13:41:28
-  approved_by: stuff@stuffdev.de
-- 
-  uuid: 5b4d9a53-16c9-4994-9dce-099ac6d835e6
-  ip: 185.238.219.112
-  label: Device 5b4d9a53
-  approved_at: 2026-10-12 11:17:13
   approved_by: stuff@stuffdev.de
 - 
   uuid: 045f9e8d-d9d6-4c08-8835-7d6944ba3b1b

@@ -1,0 +1,53 @@
+Title: Mehr Inhalte
+
+----
+
+Project-start-date: 2026-12-10
+
+----
+
+Project-start-time: 17:00:00
+
+----
+
+Project-status-from: 
+
+----
+
+Project-status-to: aktiv
+
+----
+
+Image: 
+
+----
+
+Headline: <p>Was haben wir im Advent gefunden?</p>
+
+----
+
+Description: <p>Neue Kacheln für das Dashboard sind da: Jetzt mit Onlinefundbüro und den neusten Funden. Außerdem gibt es neue Inhalte beim Kulturkraftwerk.</p>
+
+----
+
+Tags: goslar app, dashboard
+
+----
+
+Seo-title: 
+
+----
+
+Seo-description: 
+
+----
+
+Social-image: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: 0htupseprdlf1nup

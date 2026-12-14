@@ -1,0 +1,239 @@
+Title: Was ist ein MachMit!Haus?
+
+----
+
+Slide-type: template
+
+----
+
+Canva-embed-url: 
+
+----
+
+Template-preset: list
+
+----
+
+Template-title: Was ist ein MachMit!Haus?
+
+----
+
+Template-subtitle: 
+
+----
+
+Template-recurrence: 
+
+----
+
+Template-date: 
+
+----
+
+Template-time: 
+
+----
+
+Template-end-time: 
+
+----
+
+Template-location: 
+
+----
+
+Template-label: Info
+
+----
+
+Template-message: Wir verstehen uns als Anlaufstelle für Bürgerinnen und Bürger in Goslar. Kommt mit eurer Stadt ins Gespräch... denn gemeinsam machen wir die Stadt besser!
+
+----
+
+Template-highlight: 
+
+----
+
+Template-footer: 
+
+----
+
+Template-items:
+
+- 
+  meta: offene Sprechstunde
+  title: "Let's talk about"
+  text: 'Zwischen 13:00 - 18:00 Uhr laden wir euch von montags - freitags zum sprechen, kritisieren, träumen, brainstormen oder informieren ein. Komm einfach herein'
+- 
+  meta: Projekte
+  title: Gemeinsam erreichen wir mehr
+  text: >
+    Du hast eine Idee die uns alle
+    weiterbringen kann? Dann sprich uns an.
+    Wir helfen dir dabei deine Ideen
+    voranzutreiben. Mit Unterstützung,
+    Netzwerk oder Power
+- 
+  meta: mitmachen
+  title: Dabei sein
+  text: >
+    Viele Projekte, Gruppen und Ideen werden
+    in diesem Haus schon umgesetzt.
+    Vielleicht ist das Passende für dich
+    sogar schon dabei
+
+----
+
+Template-kpis: 
+
+----
+
+Template-meter-style: 
+
+----
+
+Template-meter-scale: 
+
+----
+
+Template-meters: 
+
+----
+
+Video-source: upload
+
+----
+
+Video-file: 
+
+----
+
+Video-embed: 
+
+----
+
+Video-autoplay: true
+
+----
+
+Video-muted: true
+
+----
+
+Video-loop: false
+
+----
+
+Calendar-source-type: external
+
+----
+
+Calendar-source: 
+
+----
+
+Calendar-pages: 
+
+----
+
+Calendar-layout: list
+
+----
+
+Calendar-range: week
+
+----
+
+Calendar-max-events: 5
+
+----
+
+Tree-title: 
+
+----
+
+Tree-subtitle: 
+
+----
+
+Tree-form-link: 
+
+----
+
+Tree-qr-label: 
+
+----
+
+Tree-visible-balls: 6
+
+----
+
+Tree-seconds-per-greeting: 6
+
+----
+
+Transition: slide
+
+----
+
+Transition-duration: 1
+
+----
+
+Bg-type: image
+
+----
+
+Bg-image: - file://ec0kauafwropgbxc
+
+----
+
+Bg-size: cover
+
+----
+
+Bg-video: 
+
+----
+
+Bg-color: #fff
+
+----
+
+Color-scheme: light
+
+----
+
+Overlay-preset: custom
+
+----
+
+Overlay-color: #fff
+
+----
+
+Overlay-opacity: 90
+
+----
+
+Overlay-gradient: none
+
+----
+
+Overlay-strength: 60
+
+----
+
+Content-layout: 
+
+----
+
+Duration-mode: auto
+
+----
+
+Duration-override: 15
+
+----
+
+Uuid: zwqdhow8r06kakzf

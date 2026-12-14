@@ -1,0 +1,205 @@
+Title: GMG_XMAS_2
+
+----
+
+Slide-type: template
+
+----
+
+Canva-embed-url: 
+
+----
+
+Template-preset: image
+
+----
+
+Template-title: 
+
+----
+
+Template-subtitle: 
+
+----
+
+Template-recurrence: 
+
+----
+
+Template-date: 
+
+----
+
+Template-time: 
+
+----
+
+Template-end-time: 
+
+----
+
+Template-location: 
+
+----
+
+Template-label: 
+
+----
+
+Template-message: 
+
+----
+
+Template-highlight: 
+
+----
+
+Template-footer: 
+
+----
+
+Template-items: 
+
+----
+
+Template-kpis: 
+
+----
+
+Template-meter-style: bars
+
+----
+
+Template-meter-scale: load
+
+----
+
+Template-meters: 
+
+----
+
+Video-source: upload
+
+----
+
+Video-file: 
+
+----
+
+Video-embed: 
+
+----
+
+Video-autoplay: true
+
+----
+
+Video-muted: true
+
+----
+
+Video-loop: false
+
+----
+
+Calendar-source-type: external
+
+----
+
+Calendar-source: 
+
+----
+
+Calendar-pages: 
+
+----
+
+Calendar-layout: list
+
+----
+
+Calendar-range: week
+
+----
+
+Calendar-max-events: 5
+
+----
+
+Tree-title: 
+
+----
+
+Tree-subtitle: 
+
+----
+
+Tree-form-link: 
+
+----
+
+Tree-qr-label: 
+
+----
+
+Tree-visible-balls: 6
+
+----
+
+Tree-seconds-per-greeting: 6
+
+----
+
+Transition: fade
+
+----
+
+Transition-duration: 1
+
+----
+
+Bg-type: image
+
+----
+
+Bg-image: - file://f42hu1p0k2q4ojwk
+
+----
+
+Bg-size: cover
+
+----
+
+Bg-video: 
+
+----
+
+Bg-color: #000000
+
+----
+
+Color-scheme: 
+
+----
+
+Overlay-preset: none
+
+----
+
+Overlay-color: #000000
+
+----
+
+Overlay-opacity: 40
+
+----
+
+Overlay-gradient: none
+
+----
+
+Overlay-strength: 60
+
+----
+
+Uuid: lqs57srvansh8uxs

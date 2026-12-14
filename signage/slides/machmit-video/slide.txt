@@ -1,0 +1,209 @@
+Title: Lagerfeuer
+
+----
+
+Slide-type: video
+
+----
+
+Canva-embed-url: 
+
+----
+
+Template-preset: 
+
+----
+
+Template-title: 
+
+----
+
+Template-subtitle: 
+
+----
+
+Template-recurrence: 
+
+----
+
+Template-date: 
+
+----
+
+Template-time: 
+
+----
+
+Template-end-time: 
+
+----
+
+Template-location: 
+
+----
+
+Template-label: 
+
+----
+
+Template-message: 
+
+----
+
+Template-highlight: 
+
+----
+
+Template-footer: 
+
+----
+
+Template-items: 
+
+----
+
+Video-source: embed
+
+----
+
+Video-file: 
+
+----
+
+Video-embed: https://www.youtube.com/watch?v=HiZcNXbfsms
+
+----
+
+Video-autoplay: true
+
+----
+
+Video-muted: true
+
+----
+
+Video-loop: false
+
+----
+
+Calendar-source-type: external
+
+----
+
+Calendar-source: 
+
+----
+
+Calendar-pages: 
+
+----
+
+Calendar-layout: list
+
+----
+
+Calendar-range: week
+
+----
+
+Calendar-max-events: 5
+
+----
+
+Tree-title: 
+
+----
+
+Tree-subtitle: 
+
+----
+
+Tree-form-link: 
+
+----
+
+Tree-qr-label: 
+
+----
+
+Tree-visible-balls: 
+
+----
+
+Tree-seconds-per-greeting: 
+
+----
+
+Transition: fade
+
+----
+
+Transition-duration: 1
+
+----
+
+Bg-type: none
+
+----
+
+Bg-image: 
+
+----
+
+Bg-size: cover
+
+----
+
+Bg-video: 
+
+----
+
+Bg-color: 
+
+----
+
+Color-scheme: 
+
+----
+
+Overlay-preset: 
+
+----
+
+Overlay-color: #000000
+
+----
+
+Overlay-opacity: 40
+
+----
+
+Overlay-gradient: none
+
+----
+
+Overlay-strength: 
+
+----
+
+Duration-mode: auto
+
+----
+
+Duration-override: 15
+
+----
+
+Uuid: ftwmkvdvs6nubmsk
+
+----
+
+Content-layout: 
+
+----
+
+Bg-position: center
+
+----
+
+Overlay-enabled: true

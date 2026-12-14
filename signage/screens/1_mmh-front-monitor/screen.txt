@@ -6,19 +6,40 @@ Screen-id: mmh-entrance
 
 ----
 
-Orientation: horizontal
+Orientation: vertical
 
 ----
 
-Status: true
+Assigned-channel: signage/channels/front
 
 ----
 
-Assigned-channel: signage/channels/aktuelle-veranstaltungen-und-projekte-kopie
+Channel-schedule:
 
-----
-
-Channel-schedule: 
+- 
+  channel: signage/channels/donnerstag
+  mode: add
+  days: thu
+  date_start: 2026-01-01
+  date_end: 2028-01-01
+  time_start: 08:00:00
+  time_end: 00:00:00
+- 
+  channel: signage/channels/mittwoch
+  mode: add
+  days: wed
+  date_start: 2026-01-01
+  date_end: 2028-01-01
+  time_start: 08:00:00
+  time_end: 00:00:00
+- 
+  channel: signage/channels/weihnachten-gmg
+  mode: add
+  days: mon, tue, wed, thu, fri, sat, sun
+  date_start: 2026-12-01
+  date_end: ""
+  time_start: ""
+  time_end: ""
 
 ----
 
@@ -26,12 +47,12 @@ Active-times:
 
 - 
   start: 08:00:00
-  end: 20:00:00
+  end: 22:00:00
   days: mon, tue, wed, thu, fri, sat, sun
 
 ----
 
-Standby-mode: custom
+Standby-mode: logo
 
 ----
 
@@ -80,6 +101,10 @@ Pending-requests:
 
 ----
 
+Status: true
+
+----
+
 Whitelist:
 
 - 
@@ -87,6 +112,36 @@ Whitelist:
   ip: 185.238.219.83
   label: Device 3f2dd4fe
   approved_at: 2026-10-12 09:12:47
+  approved_by: stuff@stuffdev.de
+- 
+  uuid: 4b1c57d7-6685-4441-b422-4bc53bf9c93e
+  ip: 185.238.219.41
+  label: Device 4b1c57d7
+  approved_at: 2026-11-25 11:33:12
+  approved_by: stuff@stuffdev.de
+- 
+  uuid: c6aae8be-6ca8-42a3-b762-2c98447a40e6
+  ip: ""
+  label: Device c6aae8be
+  approved_at: 2026-12-02 12:41:24
+  approved_by: stuff@stuffdev.de
+- 
+  uuid: f68d013a-bf1a-4830-8f8b-50c656931c71
+  ip: 185.238.219.90
+  label: Device f68d013a
+  approved_at: 2026-12-02 17:39:57
+  approved_by: stuff@stuffdev.de
+- 
+  uuid: 560f52ef-322c-4c32-828a-85dd59b86d23
+  ip: 185.238.219.66
+  label: Device 560f52ef
+  approved_at: 2026-12-02 18:58:59
+  approved_by: stuff@stuffdev.de
+- 
+  uuid: 5b4d9a53-16c9-4994-9dce-099ac6d835e6
+  ip: 185.238.219.108
+  label: Unknown Device
+  approved_at: 2026-12-02 20:21:34
   approved_by: stuff@stuffdev.de
 
 ----

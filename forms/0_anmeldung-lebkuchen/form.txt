@@ -1,0 +1,29 @@
+Title: Anmeldung Lebkuchen
+
+----
+
+Fields: [{"attrs":[],"columns":[{"blocks":[{"content":{"key":"name","label":"Name","placeholder":"","required":"true","errormessage":"","maxlength":"","allowedcharacters":"all","maxlengtherrormessage":"","characterserrormessage":""},"id":"39720939-4721-4da1-aada-f40a9b987316","isHidden":false,"type":"text-field"},{"content":{"key":"e-mail","label":"e-Mail","placeholder":"","required":"true","errormessage":""},"id":"512126db-7dfe-4424-891f-bc49171be648","isHidden":false,"type":"email-field"},{"content":{"key":"bausatze","label":"benötigte Bausätze","placeholder":"1xKind + 1x Erwachsener = 1 Bausatz","required":"true","errormessage":"","maxlength":"","allowedcharacters":"all","maxlengtherrormessage":"","characterserrormessage":""},"id":"471a9ae1-4846-4437-b283-98cbcc4dfc63","isHidden":false,"type":"text-field"},{"content":{"key":"datenschutz","label":"Datenschutz","options":[{"value":"dsgvo","label":"Ich stimme der Erhebung, Speicherung, Übertragung und Nutzung meiner Daten zum Zwecke \"Organisation der Lebkuchenwerkstatt\" einschließlich Auswertung zu. Die Datenschutzbestimmungen der Stadt Goslar finden Anwendung."}],"min":1,"max":"","errormessage":""},"id":"d38b643d-c30c-441f-9783-418415fa9502","isHidden":false,"type":"checkbox-field"}],"id":"dbcb0a18-70e4-4481-9f33-e3e583d5f766","width":"1/1"}],"id":"eb09095c-2482-454b-b87d-e110af7cdd1d"},{"attrs":[],"columns":[{"blocks":[{"content":{"label":""},"id":"b18383ab-94eb-4a54-8aca-0dfc55529d57","isHidden":false,"type":"button-field"}],"id":"2ccb5c7d-0b14-447e-a4b8-c9d5616747cf","width":"1/1"}],"id":"9892d47d-2817-477e-820d-56d70b54b68f"}]
+
+----
+
+Actions: [{"content":{"sendto":{"type":"dynamic","field":"512126db-7dfe-4424-891f-bc49171be648"},"replyto":{"type":"static","value":"machmit@goslar.de"},"subject":"Lebkuchenwerkstatt: Wir haben deine Daten bekommen","fieldtemplate":"<p>Hallo <span data-dreamform-field=\"true\" data-field=\"{{ name }}\">{{ name }}</span> </p><p>Vielen Dank für dein Interesse an der Lebkuchenwerkstatt am 18. Dezember im MachMit!Haus. Wir haben deine Daten bekommen. In Kürze bekommst du von uns eine e-Mail zum Stand deiner Anmeldung. </p><p>Sollte sich binnen 72 Stunden niemand bei dir gemeldet haben, freuen wir uns über einen kurzen Rückruf unter 05321 704 525</p><p></p><p>Dein MachMit!Haus-Team</p>","kirbytemplate":"dreamform","attachments":""},"id":"7dadf77e-6f7a-4164-903a-08ecffc7ba3a","isHidden":false,"type":"email-action"},{"content":{"sendto":{"type":"static","value":"machmit@goslar.de"},"replyto":{"type":"dynamic","field":"512126db-7dfe-4424-891f-bc49171be648"},"subject":"Lebkuchenwerkstatt: Eine Anmeldung ist eingegangen","fieldtemplate":"<p>Hallo liebe Team,</p><p>folgende Anmeldung ist auf machmit.goslar.de zur Lebkuchenwerkstatt eingegangen:</p><p></p><p>Name: <span data-dreamform-field=\"true\" data-field=\"{{ name }}\">{{ name }}</span> </p><p>E-Mail: <span data-dreamform-field=\"true\" data-field=\"{{ e_mail }}\">{{ e_mail }}</span> </p><p>Bausätze (je 1 Kind und 1 Erwachsener): <span data-dreamform-field=\"true\" data-field=\"{{ bausatze }}\">{{ bausatze }}</span> </p><p></p><p>Der Nutzer / die Nutzerin hat bisher eine Bestätigungsmail mit einem Rückmeldefenster von unserer Seite mit 72h bekommen. Eine Bestätigung der Anmeldung steht noch aus.</p>","kirbytemplate":"dreamform","attachments":""},"id":"497dbc3e-5ebe-4544-b21e-f24eec059b0e","isHidden":false,"type":"email-action"}]
+
+----
+
+Successmessage: 
+
+----
+
+Continueonerror: false
+
+----
+
+Runworkflowinqueue: true
+
+----
+
+Storesubmissions: true
+
+----
+
+Uuid: 09zxr3gkc3mledro

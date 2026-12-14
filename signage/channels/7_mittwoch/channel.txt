@@ -1,0 +1,62 @@
+Title: Mittwoch
+
+----
+
+Channel-id: mittwochs
+
+----
+
+Description: Programminhalte Mittwochs
+
+----
+
+Default-bg-image: 
+
+----
+
+Default-bg-video: 
+
+----
+
+Default-bg-color: #fff
+
+----
+
+Default-color-scheme: dark
+
+----
+
+Default-overlay-preset: none
+
+----
+
+Default-overlay-color: #fff
+
+----
+
+Default-overlay-opacity: 40
+
+----
+
+Default-overlay-gradient: to-top
+
+----
+
+Default-overlay-strength: 60
+
+----
+
+Slides:
+
+- 
+  slide:
+    - page://8zazwnpheb56a7df
+  duration: ""
+- 
+  slide:
+    - page://4iac2dkdpqrx1ltv
+  duration: ""
+
+----
+
+Uuid: 4fg2ojafofjjlgvz

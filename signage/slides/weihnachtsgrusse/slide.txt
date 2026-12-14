@@ -6,19 +6,11 @@ Slide-type: christmas_tree
 
 ----
 
-Content-layout: 
-
-----
-
 Canva-embed-url: 
 
 ----
 
 Template-preset: event_focus
-
-----
-
-Template-theme: light
 
 ----
 
@@ -66,7 +58,7 @@ Template-footer:
 
 ----
 
-Template-image: 
+Template-items: 
 
 ----
 
@@ -118,11 +110,11 @@ Calendar-max-events: 5
 
 ----
 
-Tree-title: Happy Murmeltiertag!
+Tree-title: Frohe Weihnachten
 
 ----
 
-Tree-subtitle: Ja, du brauchst eine Freigabe
+Tree-subtitle: Lass uns deine Grüße da!
 
 ----
 
@@ -142,14 +134,6 @@ Tree-seconds-per-greeting: 6
 
 ----
 
-Duration-mode: manual
-
-----
-
-Duration-override: 300
-
-----
-
 Transition: fade
 
 ----
@@ -162,15 +146,7 @@ Bg-type: image
 
 ----
 
-Bg-image: - file://ybgpao2qzp8cbrti
-
-----
-
-Bg-video: 
-
-----
-
-Bg-position: focus
+Bg-image: - file://vfkjumypumw5e4vl
 
 ----
 
@@ -178,15 +154,27 @@ Bg-size: cover
 
 ----
 
-Overlay-enabled: true
+Bg-video: 
 
 ----
 
-Overlay-color: #005e1a
+Bg-color: 
 
 ----
 
-Overlay-opacity: 25
+Color-scheme: 
+
+----
+
+Overlay-preset: custom
+
+----
+
+Overlay-color: #41bc00
+
+----
+
+Overlay-opacity: 90
 
 ----
 
@@ -194,7 +182,19 @@ Overlay-gradient: radial
 
 ----
 
-Overlay-strength: 100
+Overlay-strength: 60
+
+----
+
+Content-layout: 
+
+----
+
+Duration-mode: manual
+
+----
+
+Duration-override: 120
 
 ----
 

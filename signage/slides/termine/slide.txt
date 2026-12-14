@@ -6,10 +6,6 @@ Slide-type: calendar
 
 ----
 
-Content-layout: 
-
-----
-
 Canva-embed-url: 
 
 ----
@@ -18,15 +14,15 @@ Template-preset:
 
 ----
 
-Template-theme: 
-
-----
-
 Template-title: 
 
 ----
 
 Template-subtitle: 
+
+----
+
+Template-recurrence: 
 
 ----
 
@@ -62,7 +58,23 @@ Template-footer:
 
 ----
 
-Template-image: 
+Template-items: 
+
+----
+
+Template-kpis: 
+
+----
+
+Template-meter-style: 
+
+----
+
+Template-meter-scale: 
+
+----
+
+Template-meters: 
 
 ----
 
@@ -114,11 +126,51 @@ Calendar-max-events: 6
 
 ----
 
-Duration-mode: auto
+Tree-title: 
 
 ----
 
-Duration-override: 60
+Tree-subtitle: 
+
+----
+
+Tree-form-link: 
+
+----
+
+Tree-qr-label: 
+
+----
+
+Tree-visible-balls: 
+
+----
+
+Tree-seconds-per-greeting: 
+
+----
+
+Horoscope-signs-per-round: 
+
+----
+
+Horoscope-seconds-per-sign: 
+
+----
+
+Horoscope-qr: false
+
+----
+
+Horoscope-qr-link: 
+
+----
+
+Horoscope-qr-title: 
+
+----
+
+Horoscope-qr-text: 
 
 ----
 
@@ -130,19 +182,11 @@ Transition-duration: 1
 
 ----
 
-Bg-type: color
+Bg-type: image
 
 ----
 
-Bg-image: 
-
-----
-
-Bg-video: 
-
-----
-
-Bg-position: center
+Bg-image: - file://gzbox9hyn1dwtcqj
 
 ----
 
@@ -150,7 +194,19 @@ Bg-size: cover
 
 ----
 
-Overlay-enabled: true
+Bg-video: 
+
+----
+
+Bg-color: 
+
+----
+
+Color-scheme: dark
+
+----
+
+Overlay-preset: strong
 
 ----
 
@@ -163,6 +219,22 @@ Overlay-opacity: 40
 ----
 
 Overlay-gradient: none
+
+----
+
+Overlay-strength: 
+
+----
+
+Content-layout: 
+
+----
+
+Duration-mode: auto
+
+----
+
+Duration-override: 15
 
 ----
 

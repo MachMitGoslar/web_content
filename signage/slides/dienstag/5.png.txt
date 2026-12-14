@@ -22,4 +22,8 @@ Uuid: nmapawqwyfe1i2d2
 
 ----
 
-Template: blocks/image
+Template: mediathek-image
+
+----
+
+Source-hash: d0978355d107404b5ea2dc531ceb9e936689f8ad

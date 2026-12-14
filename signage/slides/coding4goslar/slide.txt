@@ -6,10 +6,6 @@ Slide-type: template
 
 ----
 
-Content-layout: 
-
-----
-
 Canva-embed-url: 
 
 ----
@@ -18,15 +14,15 @@ Template-preset: event_focus
 
 ----
 
-Template-theme: light
-
-----
-
 Template-title: Coding4Goslar
 
 ----
 
 Template-subtitle: DER offene Programmierer Space im MachMit!Haus. Coding + Pizza + Talk = Love
+
+----
+
+Template-recurrence: Immer Mittwochs
 
 ----
 
@@ -62,7 +58,23 @@ Template-footer:
 
 ----
 
-Template-image: 
+Template-items: 
+
+----
+
+Template-kpis: 
+
+----
+
+Template-meter-style: 
+
+----
+
+Template-meter-scale: 
+
+----
+
+Template-meters: 
 
 ----
 
@@ -138,11 +150,27 @@ Tree-seconds-per-greeting: 6
 
 ----
 
-Duration-mode: auto
+Horoscope-signs-per-round: 
 
 ----
 
-Duration-override: 15
+Horoscope-seconds-per-sign: 
+
+----
+
+Horoscope-qr: false
+
+----
+
+Horoscope-qr-link: 
+
+----
+
+Horoscope-qr-title: 
+
+----
+
+Horoscope-qr-text: 
 
 ----
 
@@ -154,19 +182,11 @@ Transition-duration: 1
 
 ----
 
-Bg-type: none
+Bg-type: image
 
 ----
 
-Bg-image: 
-
-----
-
-Bg-video: 
-
-----
-
-Bg-position: focus
+Bg-image: - file://3nr4iwiqtrftgrsb
 
 ----
 
@@ -174,7 +194,19 @@ Bg-size: cover
 
 ----
 
-Overlay-enabled: true
+Bg-video: 
+
+----
+
+Bg-color: 
+
+----
+
+Color-scheme: dark
+
+----
+
+Overlay-preset: strong
 
 ----
 
@@ -187,6 +219,22 @@ Overlay-opacity: 40
 ----
 
 Overlay-gradient: none
+
+----
+
+Overlay-strength: 
+
+----
+
+Content-layout: 
+
+----
+
+Duration-mode: auto
+
+----
+
+Duration-override: 15
 
 ----
 

@@ -1,0 +1,21 @@
+Title: Gruß von DaheimPlus – HH & AB
+
+----
+
+Greeting-name: DaheimPlus – HH & AB
+
+----
+
+Greeting-text: Hallo Goslar! Als neues Team für Haushaltshilfe & Alltagsbegleitung wünschen wir frohe Festtage & ein gutes neues Jahr! DaheimPlus
+
+----
+
+Submitted-at: 2026-12-12 13:55:00
+
+----
+
+Submission-ref: page://6ybet7pquwgok0lz
+
+----
+
+Uuid: qpir6kaldh8ao3kv
