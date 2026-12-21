@@ -1,0 +1,29 @@
+Title: Anmeldung Kleidertausch
+
+----
+
+Fields: [{"attrs":[],"columns":[{"blocks":[{"content":{"key":"name","label":"Name","placeholder":"","required":"true","errormessage":"Bitte gib deinen Namen ein","maxlength":"","allowedcharacters":"all","maxlengtherrormessage":"","characterserrormessage":""},"id":"bc82968d-4cab-4a29-a654-d257bc7fc9ae","isHidden":false,"type":"text-field"},{"content":{"key":"email","label":"e-Mail","placeholder":"","required":"true","errormessage":"Bitte gib deine Mail an"},"id":"f4090c8b-279e-422c-bf52-d7b21ba45683","isHidden":false,"type":"email-field"},{"content":{"key":"mitgebrachte-teile-geplante-menge","label":"Mitgebrachte Teile (geplante Menge)","options":[{"value":"1-5","label":"1-5 Teile"},{"value":"6-10","label":"6-10 Teile"}],"required":"true","errormessage":""},"id":"ccd61e7a-d242-4e50-ba34-78aafb877659","isHidden":false,"type":"radio-field"},{"content":{"key":"davon-gr-en-in","label":"davon Größen in","options":[{"value":"s","label":"S"},{"value":"m","label":"M"},{"value":"l","label":"L"},{"value":"xl","label":"XL"},{"value":"xxl","label":"XXL"},{"value":"sonstige","label":"sonstige"}],"min":"","max":"","errormessage":""},"id":"8fd98445-e32c-482b-a60c-36fcbf93f36d","isHidden":false,"type":"checkbox-field"},{"content":{"key":"datenschutz","label":"DSGVO","options":[{"value":"dsgvo","label":"Ich stimme der Speicherung, Übertragung und Verwendung meiner Daten zum Zwecke \"Organisation der Kleidertauschbörse\" sowie deren Auswertung zu. Die Datenschutzbestimmungen der Stadt Goslar finden Anwendung."}],"min":1,"max":"","errormessage":""},"id":"d5b6e68c-30db-4b0a-b4a1-3e35d3a339ab","isHidden":false,"type":"checkbox-field"}],"id":"86220332-ebe0-4d2f-ad13-e9fa39dd27a1","width":"1/1"}],"id":"84dd4a99-d7b7-44c7-9e94-3dac28b826e0"},{"attrs":[],"columns":[{"blocks":[{"content":{"label":""},"id":"9a0a7a02-1d04-43c6-81bf-d4b044794cbf","isHidden":false,"type":"button-field"}],"id":"63f93204-6d5a-40fd-a756-47c451df30c3","width":"1/1"}],"id":"d0bf1f25-67b5-41d7-b88f-5d00d8a957d6"}]
+
+----
+
+Actions: [{"content":{"sendto":{"type":"static","value":"machmit@goslar.de"},"replyto":{"type":"dynamic","field":"f4090c8b-279e-422c-bf52-d7b21ba45683"},"subject":"Kleidertauschbörse: Eine Anmeldung ist eingegangen","fieldtemplate":"<p>Hallo MachMit!Team,</p><p>auf machmit.goslar.de ist eine Anmelung eingegangen. Hier die Daten:</p><p>Name: <span data-dreamform-field=\"true\" data-field=\"{{ name }}\">{{ name }}</span> </p><p>e-Mail: <span data-dreamform-field=\"true\" data-field=\"{{ email }}\">{{ email }}</span> </p><p>Teile: <span data-dreamform-field=\"true\" data-field=\"{{ mitgebrachte_teile_geplante_menge }}\">{{ mitgebrachte_teile_geplante_menge }}</span> </p><p>Größen: <span data-dreamform-field=\"true\" data-field=\"{{ davon_gr_en_in }}\">{{ davon_gr_en_in }}</span> </p><p></p><p>Alle Zustimmungen sind erfolgt.</p><p></p><p>Nutzer:innen bekommen eine Eingangsbestätigung mit einer Rückmeldefrist von 72h. In diesem Zeitraum sollte eine Antwort zur Anmeldung erfolgen.</p>","kirbytemplate":"dreamform","attachments":""},"id":"b23d6d62-a1cd-4afc-ab70-5eef6e78e268","isHidden":false,"type":"email-action"},{"content":{"sendto":{"type":"dynamic","value":null,"field":"f4090c8b-279e-422c-bf52-d7b21ba45683"},"replyto":{"type":"static","value":"machmit@goslar.de"},"subject":"Kleidertauschbörse: Wir haben deine Daten erhalten","fieldtemplate":"<p>Hallo <span data-dreamform-field=\"true\" data-field=\"{{ name }}\">{{ name }}</span> ,</p><p>vielen Dank für dein Interesse an der anstehenden Kleidertauschbörse. Wir haben deine Daten erhalten.</p><p>In der nächsten Zeit bekommst du eine Rückmeldung aus unserem Team zum Stand deiner Anmeldung. In der Regel melden wir uns spätestens 72h Stunden bei dir zurück. Solltest du in der Zeit nichts von uns hören, würde wir uns über eine kurze telefonische Rückmeldung unter 05321 704 525 freuen.</p><p></p><p>Mit freundlichen Grüßen</p><p>dein Kleidertausch-Team</p>","kirbytemplate":"dreamform","attachments":""},"id":"4b864f6b-bb35-4c9c-b29e-6c8fa3bc0484","isHidden":false,"type":"email-action"}]
+
+----
+
+Successmessage: <p>Vielen Dank für deine Anmeldung. Wir haben deine Daten bekommen. In der Regel erfolgt eine Rückmeldung von unserem Team innerhalb der nächsten 72 Stunden.</p>
+
+----
+
+Continueonerror: false
+
+----
+
+Runworkflowinqueue: true
+
+----
+
+Storesubmissions: true
+
+----
+
+Uuid: f9wwmagu07iixssq

@@ -2,34 +2,6 @@ Title: MachMit!Haus
 
 ----
 
-Newsletterteaserheadline: Immer auf dem Laufenden sein?
-
-----
-
-Newsletterteasersubheadline: Jetzt Newsletter abonieren
-
-----
-
-Newsletterteasertext: 
-
-----
-
-Newsletterteaserbuttontext: Newsletter abonieren
-
-----
-
-Registrationform: - page://p8kwpmbjwhzyfyyu
-
-----
-
-Modalheadline: 
-
-----
-
-Modaltext: 
-
-----
-
 Navigation:
 
 - page://wljMYhm0m3e9QOwC

@@ -1,0 +1,229 @@
+Title: Horoskope
+
+----
+
+Slide-type: horoscope
+
+----
+
+Canva-embed-url: 
+
+----
+
+Template-preset: event_focus
+
+----
+
+Template-title: 
+
+----
+
+Template-subtitle: 
+
+----
+
+Template-recurrence: 
+
+----
+
+Template-date: 
+
+----
+
+Template-time: 
+
+----
+
+Template-end-time: 
+
+----
+
+Template-location: 
+
+----
+
+Template-label: 
+
+----
+
+Template-message: 
+
+----
+
+Template-highlight: 
+
+----
+
+Template-footer: 
+
+----
+
+Template-items: 
+
+----
+
+Template-kpis: 
+
+----
+
+Template-meter-style: bars
+
+----
+
+Template-meter-scale: load
+
+----
+
+Template-meters: 
+
+----
+
+Video-source: upload
+
+----
+
+Video-file: 
+
+----
+
+Video-embed: 
+
+----
+
+Video-autoplay: true
+
+----
+
+Video-muted: true
+
+----
+
+Video-loop: false
+
+----
+
+Calendar-source-type: external
+
+----
+
+Calendar-source: 
+
+----
+
+Calendar-pages: 
+
+----
+
+Calendar-layout: list
+
+----
+
+Calendar-range: week
+
+----
+
+Calendar-max-events: 5
+
+----
+
+Tree-title: 
+
+----
+
+Tree-subtitle: 
+
+----
+
+Tree-form-link: 
+
+----
+
+Tree-qr-label: 
+
+----
+
+Tree-visible-balls: 6
+
+----
+
+Tree-seconds-per-greeting: 6
+
+----
+
+Horoscope-signs-per-round: 2
+
+----
+
+Horoscope-seconds-per-sign: 10
+
+----
+
+Horoscope-qr: true
+
+----
+
+Horoscope-qr-link: page://fFcW7L3qjDulOCl1
+
+----
+
+Horoscope-qr-title: 
+
+----
+
+Horoscope-qr-text: 
+
+----
+
+Transition: fade
+
+----
+
+Transition-duration: 1
+
+----
+
+Bg-type: none
+
+----
+
+Bg-image: 
+
+----
+
+Bg-size: cover
+
+----
+
+Bg-video: 
+
+----
+
+Bg-color: #000000
+
+----
+
+Color-scheme: 
+
+----
+
+Overlay-preset: soft
+
+----
+
+Overlay-color: #000000
+
+----
+
+Overlay-opacity: 40
+
+----
+
+Overlay-gradient: none
+
+----
+
+Overlay-strength: 60
+
+----
+
+Uuid: wohaeshhj5ndm0aw

@@ -1,0 +1,45 @@
+Title: donnerstag
+
+----
+
+Channel-id: thursday
+
+----
+
+Description: 
+
+----
+
+Default-bg-image: 
+
+----
+
+Default-bg-video: 
+
+----
+
+Default-overlay-color: #000000
+
+----
+
+Default-overlay-opacity: 40
+
+----
+
+Default-overlay-gradient: none
+
+----
+
+Default-overlay-strength: 60
+
+----
+
+Slides:
+
+- page://a1bupdqunmxepyil
+- page://3d9soee4srwddybv
+- page://5onsyyrrqmn7yuoh
+
+----
+
+Uuid: 78qhm2a0vp8fjrae

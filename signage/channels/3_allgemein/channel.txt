@@ -1,0 +1,44 @@
+Title: Allgemein
+
+----
+
+Channel-id: allgemein
+
+----
+
+Description: 
+
+----
+
+Default-bg-image: 
+
+----
+
+Default-bg-video: 
+
+----
+
+Default-overlay-color: #00faff
+
+----
+
+Default-overlay-opacity: 80
+
+----
+
+Default-overlay-gradient: to-bottom
+
+----
+
+Default-overlay-strength: 60
+
+----
+
+Slides:
+
+- page://latrjoqrp6qkk3ly
+- page://3d9soee4srwddybv
+
+----
+
+Uuid: 8ekjpdgxwqdagyfv

@@ -26,6 +26,10 @@ Template-subtitle: Offene Sprechstunde
 
 ----
 
+Template-recurrence: 
+
+----
+
 Template-date: 2026-11-18
 
 ----
@@ -146,11 +150,11 @@ Transition-duration: 1
 
 ----
 
-Bg-type: color
+Bg-type: image
 
 ----
 
-Bg-image: 
+Bg-image: - file://nigqnizuiy5ueddu
 
 ----
 
@@ -166,7 +170,7 @@ Overlay-color: #fff
 
 ----
 
-Overlay-opacity: 100
+Overlay-opacity: 85
 
 ----
 

@@ -1,0 +1,201 @@
+Title: Goslar APP #DevTalk
+
+----
+
+Slide-type: template
+
+----
+
+Canva-embed-url: 
+
+----
+
+Template-preset: event_focus
+
+----
+
+Template-title: Goslar APP #DevTalk
+
+----
+
+Template-subtitle: Entwickeln wir gemeinsam die Goslar App weiter
+
+----
+
+Template-recurrence: jeden Donnerstag
+
+----
+
+Template-date: 2026-11-12
+
+----
+
+Template-time: 18:00:00
+
+----
+
+Template-end-time: 20:00:00
+
+----
+
+Template-location: Foyer
+
+----
+
+Template-label: Programm
+
+----
+
+Template-message: 
+
+----
+
+Template-highlight: 
+
+----
+
+Template-footer: 
+
+----
+
+Template-items: 
+
+----
+
+Video-source: upload
+
+----
+
+Video-file: 
+
+----
+
+Video-embed: 
+
+----
+
+Video-autoplay: true
+
+----
+
+Video-muted: true
+
+----
+
+Video-loop: false
+
+----
+
+Calendar-source-type: external
+
+----
+
+Calendar-source: 
+
+----
+
+Calendar-pages: 
+
+----
+
+Calendar-layout: list
+
+----
+
+Calendar-range: week
+
+----
+
+Calendar-max-events: 5
+
+----
+
+Tree-title: 
+
+----
+
+Tree-subtitle: 
+
+----
+
+Tree-form-link: 
+
+----
+
+Tree-qr-label: 
+
+----
+
+Tree-visible-balls: 
+
+----
+
+Tree-seconds-per-greeting: 
+
+----
+
+Transition: fade
+
+----
+
+Transition-duration: 1
+
+----
+
+Bg-type: image
+
+----
+
+Bg-image: - file://3nr4iwiqtrftgrsb
+
+----
+
+Bg-size: cover
+
+----
+
+Bg-video: 
+
+----
+
+Bg-color: 
+
+----
+
+Color-scheme: light
+
+----
+
+Overlay-preset: custom
+
+----
+
+Overlay-color: #fff
+
+----
+
+Overlay-opacity: 95
+
+----
+
+Overlay-gradient: to-top
+
+----
+
+Overlay-strength: 85
+
+----
+
+Content-layout: 
+
+----
+
+Duration-mode: auto
+
+----
+
+Duration-override: 15
+
+----
+
+Uuid: 5onsyyrrqmn7yuoh

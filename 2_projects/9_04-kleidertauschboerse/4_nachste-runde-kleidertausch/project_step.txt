@@ -1,0 +1,53 @@
+Title: Nächste Runde - Kleidertausch
+
+----
+
+Project-start-date: 2026-01-17
+
+----
+
+Project-start-time: 13:00:00
+
+----
+
+Project-status-from: in Vorbereitung
+
+----
+
+Project-status-to: in Vorbereitung
+
+----
+
+Image: - file://nm8rvsmkhuusrw2o
+
+----
+
+Headline: <p><strong>Der MachMit! geht in die nächste Runde!</strong></p>
+
+----
+
+Description: <p><strong>Save the Date:</strong></p><p><strong>Am 17. Januar 2027 wieder gestöbert und getauscht.</strong></p><p><strong>Wichtig für alle Tauschwilligen: Die Infos zu den genauen Anmeldeformalitäten und wie viele Teile ihr mitbringen könnt, veröffentlichen wir ganz bald hier.</strong></p><p><strong>Schon jetzt gilt: Aussortieren lohnt sich! Erzählt es euren Freundinnen und Freunden – wir freuen uns auf euch!</strong></p>
+
+----
+
+Tags: Kleidertausch, Secondhand, Nachhaltigkeit
+
+----
+
+Seo-title: 
+
+----
+
+Seo-description: 
+
+----
+
+Social-image: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: lbrkidotytrybgac

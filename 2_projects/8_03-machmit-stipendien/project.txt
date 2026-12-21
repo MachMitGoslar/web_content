@@ -26,11 +26,11 @@ Tags:
 
 ----
 
-Project-color: 
+Project-color: #34ad34
 
 ----
 
-Project-color-accents: false
+Project-color-accents: true
 
 ----
 

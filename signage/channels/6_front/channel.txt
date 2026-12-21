@@ -18,6 +18,18 @@ Default-bg-video:
 
 ----
 
+Default-bg-color: 
+
+----
+
+Default-color-scheme: dark
+
+----
+
+Default-overlay-preset: custom
+
+----
+
 Default-overlay-color: #fff
 
 ----
@@ -36,17 +48,22 @@ Default-overlay-strength: 60
 
 Slides:
 
-- page://pnkgij60l8c26qjg
-- page://y04heg18jsf1igut
-- page://vpgft1ee8dyrhpwb
-
-----
-
-Default-color-scheme: dark
-
-----
-
-Default-overlay-preset: custom
+- 
+  slide:
+    - page://pnkgij60l8c26qjg
+  duration: ""
+- 
+  slide:
+    - page://y04heg18jsf1igut
+  duration: ""
+- 
+  slide:
+    - page://vpgft1ee8dyrhpwb
+  duration: ""
+- 
+  slide:
+    - page://z95rcnfzcdkd9zbc
+  duration: ""
 
 ----
 

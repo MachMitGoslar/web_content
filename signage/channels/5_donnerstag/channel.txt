@@ -18,18 +18,7 @@ Default-bg-video:
 
 ----
 
-Default-overlay-color: #000000
-
-----
-
-Default-overlay-opacity: 40
-
-----
-
-Slides:
-
-- page://rhn0kntriqnaxz1a
-- page://3d9soee4srwddybv
+Default-bg-color: 
 
 ----
 
@@ -41,11 +30,36 @@ Default-overlay-preset: custom
 
 ----
 
+Default-overlay-color: #000000
+
+----
+
+Default-overlay-opacity: 40
+
+----
+
 Default-overlay-gradient: none
 
 ----
 
 Default-overlay-strength: 60
+
+----
+
+Slides:
+
+- 
+  slide:
+    - page://rhn0kntriqnaxz1a
+  duration: ""
+- 
+  slide:
+    - page://3d9soee4srwddybv
+  duration: ""
+- 
+  slide:
+    - page://5onsyyrrqmn7yuoh
+  duration: ""
 
 ----
 
