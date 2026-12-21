@@ -218,22 +218,6 @@ Onboarding-requests:
   approved_by: stuff@stuffdev.de
   denied_at: ""
 - 
-  uuid: 045f9e8d-d9d6-4c08-8835-7d6944ba3b1b
-  ip: 185.238.219.28
-  backend: https://machmit.goslar.de
-  url: https://machmit.goslar.de/signage
-  user_agent: >
-    Mozilla/5.0 (Windows NT 10.0; Win64;
-    x64) AppleWebKit/537.36 (KHTML, like
-    Gecko) Chrome/156.0.0.0 Safari/537.36
-  status: approved
-  assigned_screen: mmh-foyer
-  requested_at: 2026-11-05 11:41:10
-  last_seen_at: 2026-11-05 11:41:57
-  approved_at: 2026-11-05 11:41:57
-  approved_by: stuff@stuffdev.de
-  denied_at: ""
-- 
   uuid: 8ae7a192-514f-46f5-ae44-0ef71d008021
   ip: 57.141.20.55
   backend: https://machmit.goslar.de
@@ -250,6 +234,22 @@ Onboarding-requests:
   last_seen_at: 2026-12-13 04:50:49
   approved_at: ""
   approved_by: ""
+  denied_at: ""
+- 
+  uuid: 045f9e8d-d9d6-4c08-8835-7d6944ba3b1b
+  ip: 185.238.219.28
+  backend: https://machmit.goslar.de
+  url: https://machmit.goslar.de/signage
+  user_agent: >
+    Mozilla/5.0 (Windows NT 10.0; Win64;
+    x64) AppleWebKit/537.36 (KHTML, like
+    Gecko) Chrome/156.0.0.0 Safari/537.36
+  status: approved
+  assigned_screen: mmh-foyer
+  requested_at: 2026-11-05 11:41:10
+  last_seen_at: 2026-11-05 11:41:57
+  approved_at: 2026-11-05 11:41:57
+  approved_by: stuff@stuffdev.de
   denied_at: ""
 - 
   uuid: 560f52ef-322c-4c32-828a-85dd59b86d23
